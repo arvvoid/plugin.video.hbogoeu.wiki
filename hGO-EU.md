@@ -1,3 +1,7 @@
+Simple, Kodi add-on to access HBO® Go content from Kodi Media Center (http://kodi.tv).
+
+![Icon](https://raw.githubusercontent.com/arvvoid/plugin.video.hbogoeu/master/resources/icon.png)
+
 # Disclaimer
 
 This add-on is not officially commissioned/supported by HBO®. The trademark HBO® Go is registered by Home Box Office, Inc.
@@ -13,10 +17,4 @@ If an official app is available for your platform, use it instead of this.
 
 **Important: HBO® Go must be paid for!!! You need a valid HBO® Go account for the add-on to work!**
 **Register on the official HBO® Go website for your region**
-
-# hGO EU
-
-Simple, Kodi add-on to access HBO® Go content from Kodi Media Center (http://kodi.tv).
-
-![Icon](https://raw.githubusercontent.com/arvvoid/plugin.video.hbogoeu/master/resources/icon.png)
 
