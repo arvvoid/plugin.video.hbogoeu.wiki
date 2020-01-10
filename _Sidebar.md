@@ -1,5 +1,5 @@
 * [Disclaimer](https://github.com/arvvoid/plugin.video.hbogoeu/wiki#disclaimer)
 * [Install instruction](https://github.com/arvvoid/plugin.video.hbogoeu/wiki/Install-instruction)
-* [Guides / Use Examples](https://github.com/arvvoid/plugin.video.hbogoeu/wiki/Guides---Use-Examples)
+* [Guides](https://github.com/arvvoid/plugin.video.hbogoeu/wiki/Guides---Use-Examples)
 * [Troubleshoot](https://github.com/arvvoid/plugin.video.hbogoeu/wiki/Troubleshoot)
 * [FAQ](https://github.com/arvvoid/plugin.video.hbogoeu/wiki/FAQ)
