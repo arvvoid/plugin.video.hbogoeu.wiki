@@ -1,5 +1,5 @@
-Disclaimer
-Install instruction
-Guides / Use Examples
-Troubleshoot
-FAQ
+* Disclaimer
+* Install instruction
+* Guides / Use Examples
+* Troubleshoot
+* FAQ
