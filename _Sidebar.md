@@ -8,7 +8,7 @@
 
 Development
 
-* [Structure](https://github.com/arvvoid/plugin.video.hbogoeu/Development-Structure)
-* [Releases](https://github.com/arvvoid/plugin.video.hbogoeu/Development-Releases)
+* [Structure](https://github.com/arvvoid/plugin.video.hbogoeu/wiki/Development:-Structure)
+* [Releases](https://github.com/arvvoid/plugin.video.hbogoeu/Development:-Releases)
 * [API EU](https://github.com/arvvoid/plugin.video.hbogoeu/API-EU)
 * [API Nordic+Spain](https://github.com/arvvoid/plugin.video.hbogoeu/API-Nordic+Spain)
