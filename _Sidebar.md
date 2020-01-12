@@ -9,6 +9,6 @@
 Development
 
 * [Structure](https://github.com/arvvoid/plugin.video.hbogoeu/wiki/Development:-Structure)
-* [Releases](https://github.com/arvvoid/plugin.video.hbogoeu/Development:-Releases)
+* [Releases](https://github.com/arvvoid/plugin.video.hbogoeu/wiki/Development:-Releases)
 * [API EU](https://github.com/arvvoid/plugin.video.hbogoeu/API-EU)
 * [API Nordic+Spain](https://github.com/arvvoid/plugin.video.hbogoeu/API-Nordic+Spain)
