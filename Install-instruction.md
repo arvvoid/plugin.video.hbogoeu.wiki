@@ -10,7 +10,6 @@ sudo apt install build-essential python-setuptools python-pip libnss3 libnspr4
 sudo pip install wheel pycryptodomex
 ```
 * *OPTIONAL: Configure additional preferences in the add-on config*
-```
 
 ## Manual Download/Install
 
