@@ -1,1 +1,1 @@
-Under contruction
+* [Create TMDB Helper Player](https://github.com/arvvoid/plugin.video.hbogoeu/wiki/Guide:-Create-TMDB-Helper-Player)
