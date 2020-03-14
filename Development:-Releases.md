@@ -8,7 +8,7 @@ Kodi Leia branch will contain code ready Leia and from that branch will get subm
 
 At the moment sending to the Matrix branch fail because of missing dependencies in Matrix repository. Once all the dependencies are available the add-on will be available in Matrix Kodi repository again.
 
-From local to make ZIPs to both leia and matrix simply run:
+From local to make ZIPs for both leia and matrix simply run:
 `make`
 
 To just run test (default: leia if you are on a branch called matrix, matrix tests will be run):
