@@ -1,4 +1,4 @@
-The add-on code is both Python 2 and 3 compatible, and it will stay that way at least until Kodi 19 Matrix Stable is out and mature.
+The add-on code is both Python 2 and 3 compatible and both Kodi 18 and 19 compatible, and it will stay that way at least until Kodi 19 Matrix Stable is out and mature.
 
 Since Kodi 19, in the end, is making a hard ABI split, 2 versions will get releases from now on every release.
 
