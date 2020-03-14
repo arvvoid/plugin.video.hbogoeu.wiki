@@ -7,3 +7,24 @@ The master branch will contain code ready for the current stable Kodi 18.x versi
 Kodi Leia branch will contain code ready Leia and from that branch will get submitted to the official Kodi repository for Leia (the difference is only in the ABI version in addon.xml). Kodi Matrix branch will contain code ready for Matrix from that branch will get submitted to the official Kodi repository for Matrix (the difference is only in the ABI version in addon.xml).
 
 At the moment sending to the Matrix branch fail because of missing dependencies in Matrix repository. Once all the dependencies are available the add-on will be available in Matrix Kodi repository again.
+
+From local to make ZIPs to both leia and matrix simply run:
+`make`
+
+To just run test (default: leia if you are on a branch called matrix, matrix tests will be run):
+`make test`
+
+To run tests for both leia and matrix on same code run:
+`make test-multi`
+
+Make ZIPs skip tests:
+`make zip`
+
+Make ZIP from the last commit on the current branch:
+`make git-zip`
+
+Edit ABI for leia:
+`make abi-leia`
+
+Edit ABI for matrix:
+`make abi-matrix`
