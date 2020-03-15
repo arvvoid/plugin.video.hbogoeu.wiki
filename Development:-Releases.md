@@ -32,8 +32,8 @@ Edit ABI for matrix:
 `make abi-matrix`
 
 To merge to the leia or matrix branch for push to the official repo:
-`
+```
 git checkout $BRANCH_NAME
 git merge $TAG_NAME --squash --allow-unrelated-histories
-`
+```
 perform the merge and push
