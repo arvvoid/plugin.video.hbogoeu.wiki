@@ -41,3 +41,5 @@ For leia make sure the version and abi is set for leia:
 For matrix make sure the version and abi is set for matrix:
 `make abi-matrix`
 perform the merge (resolve any conflict by choosing the new version over the old) and push, Travis will take care of the rest.
+
+Never push both Leia and Matrix branches together. First, push leia and after it gets accepted and merged in the official Kodi add-on repo, push matrix. That's an unsolved limitation for now.
