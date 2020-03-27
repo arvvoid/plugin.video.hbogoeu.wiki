@@ -36,4 +36,8 @@ To merge to the leia or matrix branch for push to the official repo:
 git checkout $BRANCH_NAME
 git merge $TAG_NAME --squash --allow-unrelated-histories
 ```
-perform the merge and push, Travis will take care of the rest
+For leia make sure the version and abi is set for leia:
+`make abi-leia`
+For matrix make sure the version and abi is set for matrix:
+`make abi-matrix`
+perform the merge (resolve any conflict by choosing the new version over the old) and push, Travis will take care of the rest.
