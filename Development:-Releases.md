@@ -1,12 +1,14 @@
 The add-on code is both Python 2 and 3 compatible and both Kodi 18 and 19 compatible, and it will stay that way at least until Kodi 19 Matrix Stable is out and mature.
 
-Since Kodi 19, in the end, is making a hard ABI split, 2 versions will get released from now on every release.
+The master branch contains code ready for the current stable Kodi 18.x version as it is. 
+An automated script will make releases for both Kodi 18 Leia and Kodi 19 Matrix from the same source (the difference is only in the xbmc.python version in addon.xml).
 
-The master branch will contain code ready for the current stable Kodi 18.x version. An automated script will make releases for both Kodi 18 Leia and Kodi 19 Matrix from the same source (the difference is only in the ABI version in addon.xml).
-
-Kodi Leia branch will contain code ready Leia and from that branch will get submitted to the official Kodi repository for Leia (the difference is only in the ABI version in addon.xml). Kodi Matrix branch will contain code ready for Matrix from that branch will get submitted to the official Kodi repository for Matrix (the difference is only in the ABI version in addon.xml).
+Kodi Leia branch will contain code ready for Leia and from that branch will get submitted to the official Kodi repository for Leia (the difference is only in the xbmc.python version in addon.xml). 
+Kodi Matrix branch will contain code ready for Matrix from that branch will get submitted to the official Kodi repository for Matrix (the difference is only in the xbmc.python version in addon.xml and +matrix.1 will get appended to the version).
 
 At the moment sending to the Matrix branch fail because of missing dependencies in Matrix repository. Once all the dependencies are available the add-on will be available in Matrix Kodi repository again.
+
+## Instructions/memo for repository maintainer:
 
 These commands work from UNIX like systems (UNIX,LINUX,macOS, linux like enviroments on other os,ecc...):
 
