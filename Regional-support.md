@@ -44,230 +44,233 @@
 Last update: 2020-04-07
 
 * Bosnia and Herzegovina
-   * DIRECT D2C or AFFILIATE: HBO Bosnia and Herzegovina
-   * Bosnia and Herzegovina: HBO Development Bosnia
-   * Bosnia and Herzegovina: HBO GO VIP/Club Bosnia
-   * Bosnia and Herzegovina: Telemach
-   * Bosnia and Herzegovina: Telrad Net
+   * DIRECT D2_C: HBO Bosnia and Herzegovina
+   * AFFILIATE: HBO Development Bosnia
+   * AFFILIATE: HBO GO VIP/Club Bosnia
+   * AFFILIATE: Telemach
+   * AFFILIATE: Telrad Net
 
 * Bulgaria
-   * DIRECT D2C or AFFILIATE: HBO Bulgaria
-   * DIRECT D2C or AFFILIATE: Telekabel
-   * DIRECT D2C or AFFILIATE: NET1
-   * Bulgaria: A1
-   * Bulgaria: HBO GO Vip/Club Bulgaria
-   * Bulgaria: M SAT CABLE EAD
-   * Bulgaria: NetSurf
-   * Bulgaria: NetWorx
-   * Bulgaria: Silistra TV - Силистра ТВ
-   * Bulgaria: Telenor
-   * Bulgaria: Vivacom
+   * DIRECT D2_C: HBO Bulgaria
+   * DIRECT AFFILIATE: Telekabel
+   * DIRECT AFFILIATE: NET1
+   * AFFILIATE: A1
+   * AFFILIATE: HBO GO Vip/Club Bulgaria
+   * AFFILIATE: M SAT CABLE EAD
+   * AFFILIATE: NetSurf
+   * AFFILIATE: NetWorx
+   * AFFILIATE: Silistra TV - Силистра ТВ
+   * AFFILIATE: Telenor
+   * AFFILIATE: Vivacom
 
 * Croatia
-   * DIRECT D2C or AFFILIATE: HBO Croatia
-   * Croatia: A1
-   * Croatia: bonbon
-   * Croatia: evotv
-   * Croatia: HBO GO Vip/Club Croatia
-   * Croatia: Hrvatski Telekom d.d.
-   * Croatia: Iskon Internet d.d.
-   * Croatia: Optima Telekom d.d.
-   * Croatia: Simpa
+   * DIRECT D2_C: HBO Croatia
+   * AFFILIATE: A1
+   * AFFILIATE: bonbon
+   * AFFILIATE: evotv
+   * AFFILIATE: HBO GO Vip/Club Croatia
+   * AFFILIATE: Hrvatski Telekom d.d.
+   * AFFILIATE: Iskon Internet d.d.
+   * AFFILIATE: Optima Telekom d.d.
+   * AFFILIATE: Simpa
 
 * Czech Republic
-   * DIRECT D2C or AFFILIATE: HBO Czech Republic
-   * DIRECT D2C or AFFILIATE: Vodafone Česká republika
-   * DIRECT D2C or AFFILIATE: Skylink CZ od 1.4.2020
-   * DIRECT D2C or AFFILIATE: UPC TV (OD 1.4.2020)
-   * Czech Republic: freeSAT Česká republika
-   * Czech Republic: Orange Slovensko, a.s.
-   * Czech Republic: Slovak Telekom
-   * Czech Republic: Lepší.TV
-   * Czech Republic: O2 CZ
-   * Czech Republic: O2 Slovensko
-   * Czech Republic: RIO Media
-   * Czech Republic: UPC BROADBAND SLOVAKIA
-   * Czech Republic: AIM
-   * Czech Republic: T-Mobile Czech Republic a.s.
-   * Czech Republic: Antik Telecom
-   * Czech Republic: CentroNet, a. s.
-   * Czech Republic: DIGI CZ s. r. o.
-   * Czech Republic: DIGI SLOVAKIA s.r.o.
-   * Czech Republic: FixPro
-   * Czech Republic: flexiTV
-   * Czech Republic: freeSAT Slovensko
-   * Czech Republic: GRAPE SC
-   * Czech Republic: HD Kabel
-   * Czech Republic: Kuki
-   * Czech Republic: MARTICO
-   * Czech Republic: Nej.cz
-   * Czech Republic: NETBOX
-   * Czech Republic: Satro
-   * Czech Republic: SATT
-   * Czech Republic: SELFNET
-   * Czech Republic: Skylink
-   * Czech Republic: sledovanitv.cz s.r.o.
-   * Czech Republic: Slovanet a.s.
-   * Czech Republic: SWAN, a. s.
-   * Czech Republic: Tesatel
-   * Czech Republic: HBO GO special
-   * Czech Republic: HBO GO Vip/Club Czech Republic
-   * Czech Republic: UPC CZ
-   * Czech Republic: HBO Development Czech
-   * Czech Republic: HBO GO VIP/Club Slovakia
+   * DIRECT D2_C: HBO Czech Republic
+   * DIRECT AFFILIATE: Vodafone Česká republika
+   * DIRECT AFFILIATE: Skylink CZ od 1.4.2020
+   * DIRECT AFFILIATE: UPC TV (OD 1.4.2020)
+   * AFFILIATE: freeSAT Česká republika
+   * AFFILIATE: Orange Slovensko, a.s.
+   * AFFILIATE: Slovak Telekom
+   * AFFILIATE: Lepší.TV
+   * AFFILIATE: O2 CZ
+   * AFFILIATE: O2 Slovensko
+   * AFFILIATE: RIO Media
+   * AFFILIATE: UPC BROADBAND SLOVAKIA
+   * AFFILIATE: AIM
+   * AFFILIATE: T-Mobile Czech Republic a.s.
+   * AFFILIATE: Antik Telecom
+   * AFFILIATE: CentroNet, a. s.
+   * AFFILIATE: DIGI CZ s. r. o.
+   * AFFILIATE: DIGI SLOVAKIA s.r.o.
+   * AFFILIATE: FixPro
+   * AFFILIATE: flexiTV
+   * AFFILIATE: freeSAT Slovensko
+   * AFFILIATE: GRAPE SC
+   * AFFILIATE: HD Kabel
+   * AFFILIATE: Kuki
+   * AFFILIATE: MARTICO
+   * AFFILIATE: Nej.cz
+   * AFFILIATE: NETBOX
+   * AFFILIATE: Satro
+   * AFFILIATE: SATT
+   * AFFILIATE: SELFNET
+   * AFFILIATE REDIRECT LOGIN: Skylink
+   * AFFILIATE: sledovanitv.cz s.r.o.
+   * AFFILIATE: Slovanet a.s.
+   * AFFILIATE: SWAN, a. s.
+   * AFFILIATE: Tesatel
+   * AFFILIATE: HBO GO special
+   * AFFILIATE: HBO GO Vip/Club Czech Republic
+   * AFFILIATE REDIRECT LOGIN: UPC CZ
+   * AFFILIATE: HBO Development Czech
+   * AFFILIATE: HBO GO VIP/Club Slovakia
 
 * Hungary
-   * DIRECT D2C or AFFILIATE: HBO Hungary
-   * Hungary: DIGI
-   * Hungary: Magyar Telekom Nyrt.
-   * Hungary: Telenor MyTV
-   * Hungary: UPC Direct
-   * Hungary: Vodafone Magyarország Zrt.
-   * Hungary: INVITEL
-   * Hungary: Celldömölki Kábeltelevízió Kft.
-   * Hungary: Eurocable – Hello Digital
-   * Hungary: Flip
-   * Hungary: HIR-SAT 2000 Kft.
-   * Hungary: JuPiNet
-   * Hungary: Kabelszat 2002
-   * Hungary: Klapka Lakásszövetkezet
-   * Hungary: Lát-Sat Kft.
-   * Hungary: Micro-Wave kft.
-   * Hungary: MinDig TV Extra
-   * Hungary: PARISAT
-   * Hungary: PR-TELECOM
-   * Hungary: TARR Kft
-   * Hungary: Vác Városi Kábeltelevízió Kft.
-   * Hungary: Vidanet Zrt.
-   * Hungary: HBO Development Hungary
-   * Hungary: HBO GO Vip/Club Hungary
+   * DIRECT D2_C: HBO Hungary
+   * AFFILIATE: DIGI
+   * AFFILIATE: Magyar Telekom Nyrt.
+   * AFFILIATE: Telenor MyTV
+   * AFFILIATE: UPC Direct
+   * AFFILIATE: Vodafone Magyarország Zrt.
+   * AFFILIATE: INVITEL
+   * AFFILIATE: Celldömölki Kábeltelevízió Kft.
+   * AFFILIATE: Eurocable – Hello Digital
+   * AFFILIATE: Flip
+   * AFFILIATE: HIR-SAT 2000 Kft.
+   * AFFILIATE: JuPiNet
+   * AFFILIATE: Kabelszat 2002
+   * AFFILIATE: Klapka Lakásszövetkezet
+   * AFFILIATE: Lát-Sat Kft.
+   * AFFILIATE: Micro-Wave kft.
+   * AFFILIATE: MinDig TV Extra
+   * AFFILIATE: PARISAT
+   * AFFILIATE: PR-TELECOM
+   * AFFILIATE: TARR Kft
+   * AFFILIATE: Vác Városi Kábeltelevízió Kft.
+   * AFFILIATE: Vidanet Zrt.
+   * AFFILIATE: HBO Development Hungary
+   * AFFILIATE: HBO GO Vip/Club Hungary
 
 * Macedonia
-   * DIRECT D2C or AFFILIATE: HBO Macedonia
-   * Macedonia: HBO GO Vip/Club Macedonia
-   * Macedonia: А1 Македонија
-   * Macedonia: Македонски Телеком
+   * DIRECT D2_C: HBO Macedonia
+   * AFFILIATE: HBO GO Vip/Club Macedonia
+   * AFFILIATE: А1 Македонија
+   * AFFILIATE: Македонски Телеком
 
 * Montenegro
-   * DIRECT D2C or AFFILIATE: HBO Montenegro
-   * DIRECT D2C or AFFILIATE: MTEL
-   * Montenegro: Crnogorski Telekom
-   * Montenegro: HBO GO VIP/Club Montenegro
-   * Montenegro: Telemach
-   * Montenegro: Telenor
+   * DIRECT D2_C: HBO Montenegro
+   * DIRECT AFFILIATE: MTEL
+   * AFFILIATE: Crnogorski Telekom
+   * AFFILIATE: HBO GO VIP/Club Montenegro
+   * AFFILIATE: Telemach
+   * AFFILIATE: Telenor
 
 * Polonia
-   * DIRECT D2C or AFFILIATE: HBO Poland
-   * Polonia: Cyfrowy Polsat
-   * Polonia: Canal+ Platforma
-   * Polonia: Plus
-   * Polonia: UPC
-   * Polonia: Vectra
-   * Polonia: PLAY
-   * Polonia: Multimedia Polska
-   * Polonia: Netia
-   * Polonia: Orange
-   * Polonia: INEA
-   * Polonia: TOYA
-   * Polonia: JAMBOX
-   * Polonia: PROMAX
-   * Polonia: Asta-Net
-   * Polonia: TK Chopin
-   * Polonia: ELSAT
-   * Polonia: Eltronik
-   * Polonia: SatFilm
-   * Polonia: STANSAT
-   * Polonia: Dialog
-   * Polonia: Internetia
-   * Polonia: Petrotel
-   * Polonia: Cinema City – promocja
-   * Polonia: Samsung - promocja
-   * Polonia: Player+
-   * Polonia: HBO GO Vip/Club Poland
+   * DIRECT D2_C: HBO Poland
+   * AFFILIATE REDIRECT LOGIN: Cyfrowy Polsat
+   * AFFILIATE: Canal+ Platforma
+   * AFFILIATE: Plus
+   * AFFILIATE: UPC
+   * AFFILIATE: Vectra
+   * AFFILIATE: PLAY
+   * AFFILIATE: Multimedia Polska
+   * AFFILIATE: Netia
+   * AFFILIATE: Orange
+   * AFFILIATE: INEA
+   * AFFILIATE: TOYA
+   * AFFILIATE: JAMBOX
+   * AFFILIATE: PROMAX
+   * AFFILIATE: Asta-Net
+   * AFFILIATE: TK Chopin
+   * AFFILIATE: ELSAT
+   * AFFILIATE: Eltronik
+   * AFFILIATE: SatFilm
+   * AFFILIATE: STANSAT
+   * AFFILIATE: Dialog
+   * AFFILIATE: Internetia
+   * AFFILIATE: Petrotel
+   * AFFILIATE: Cinema City – promocja
+   * AFFILIATE: Samsung - promocja
+   * AFFILIATE: Player+
+   * AFFILIATE: HBO GO Vip/Club Poland
 
 * Portugal
-   * DIRECT D2C or AFFILIATE: HBO Portugal
-   * DIRECT D2C or AFFILIATE: Vodafone TV
-   * DIRECT D2C or AFFILIATE: Vodafone Móvel
+   * DIRECT D2_C: HBO Portugal
+   * DIRECT AFFILIATE: Vodafone TV
+   * DIRECT AFFILIATE: Vodafone Móvel
 
 * Romania
-   * DIRECT D2C or AFFILIATE: HBO Romania
-   * DIRECT D2C or AFFILIATE: Telekom Romania
-   * Romania: AKTA
-   * Romania: HBO GO Vip/Club Romania
-   * Romania: INES
-   * Romania: INTERSAT
-   * Romania: Metropolitan
-   * Romania: NextGen Communications
-   * Romania: Orange Romania
-   * Romania: RCS RDS
-   * Romania: TV SAT 2002
-   * Romania: Vodafone
-   * Romania: Vodafone – servicii fixe si TV – SSO
-   * Romania: Voucher HBOGO
-   * Romania: Telekom Romania Business
-   * Romania: Telekom Romania MyAccount
+   * DIRECT D2_C: HBO Romania
+   * DIRECT AFFILIATE: Telekom Romania
+   * AFFILIATE: AKTA
+   * AFFILIATE: HBO GO Vip/Club Romania
+   * AFFILIATE: INES
+   * AFFILIATE: INTERSAT
+   * AFFILIATE: Metropolitan
+   * AFFILIATE: NextGen Communications
+   * AFFILIATE: Orange Romania
+   * AFFILIATE: RCS RDS
+   * AFFILIATE: TV SAT 2002
+   * AFFILIATE: Vodafone
+   * AFFILIATE REDIRECT LOGIN: Vodafone – servicii fixe si TV – SSO
+   * AFFILIATE: Voucher HBOGO
+   * AFFILIATE: Telekom Romania Business
+   * AFFILIATE REDIRECT LOGIN: Telekom Romania MyAccount
 
 * Serbia
-   * DIRECT D2C or AFFILIATE: HBO Serbia
-   * DIRECT D2C or AFFILIATE: Test RS 1
-   * DIRECT D2C or AFFILIATE: Supernova
-   * Serbia: HBO GO Promo (rs)
-   * Serbia: HBO GO Vip/Club Serbia
-   * Serbia: SAT-TRAKT
-   * Serbia: SBB
-   * Serbia: Telekom Srbija
-   * Serbia: Telenor
+   * DIRECT D2_C: HBO Serbia
+   * DIRECT AFFILIATE: Test RS 1
+   * DIRECT AFFILIATE: Supernova
+   * AFFILIATE: HBO GO Promo (rs)
+   * AFFILIATE: HBO GO Vip/Club Serbia
+   * AFFILIATE: SAT-TRAKT
+   * AFFILIATE: SBB
+   * AFFILIATE: Telekom Srbija
+   * AFFILIATE: Telenor
 
 * Slovakia
-   * DIRECT D2C or AFFILIATE: HBO Slovakia
-   * DIRECT D2C or AFFILIATE: Skylink SK od 1.4.2020
-   * Slovakia: freeSAT Česká republika
-   * Slovakia: Orange Slovensko, a.s.
-   * Slovakia: Slovak Telekom
-   * Slovakia: Lepší.TV
-   * Slovakia: O2 CZ
-   * Slovakia: O2 Slovensko
-   * Slovakia: RIO Media
-   * Slovakia: UPC BROADBAND SLOVAKIA
-   * Slovakia: AIM
-   * Slovakia: T-Mobile Czech Republic a.s.
-   * Slovakia: Antik Telecom
-   * Slovakia: CentroNet, a. s.
-   * Slovakia: DIGI CZ s. r. o.
-   * Slovakia: DIGI SLOVAKIA s.r.o.
-   * Slovakia: FixPro
-   * Slovakia: flexiTV
-   * Slovakia: freeSAT Slovensko
-   * Slovakia: GRAPE SC
-   * Slovakia: HD Kabel
-   * Slovakia: Kuki
-   * Slovakia: MARTICO
-   * Slovakia: Nej.cz
-   * Slovakia: NETBOX
-   * Slovakia: Satro
-   * Slovakia: SATT
-   * Slovakia: SELFNET
-   * Slovakia: Skylink
-   * Slovakia: sledovanitv.cz s.r.o.
-   * Slovakia: Slovanet a.s.
-   * Slovakia: SWAN, a. s.
-   * Slovakia: Tesatel
-   * Slovakia: HBO GO special
-   * Slovakia: HBO GO Vip/Club Czech Republic
-   * Slovakia: UPC CZ
-   * Slovakia: HBO Development Czech
-   * Slovakia: HBO GO VIP/Club Slovakia
+   * DIRECT D2_C: HBO Slovakia
+   * DIRECT AFFILIATE: Skylink SK od 1.4.2020
+   * AFFILIATE: freeSAT Česká republika
+   * AFFILIATE: Orange Slovensko, a.s.
+   * AFFILIATE: Slovak Telekom
+   * AFFILIATE: Lepší.TV
+   * AFFILIATE: O2 CZ
+   * AFFILIATE: O2 Slovensko
+   * AFFILIATE: RIO Media
+   * AFFILIATE: UPC BROADBAND SLOVAKIA
+   * AFFILIATE: AIM
+   * AFFILIATE: T-Mobile Czech Republic a.s.
+   * AFFILIATE: Antik Telecom
+   * AFFILIATE: CentroNet, a. s.
+   * AFFILIATE: DIGI CZ s. r. o.
+   * AFFILIATE: DIGI SLOVAKIA s.r.o.
+   * AFFILIATE: FixPro
+   * AFFILIATE: flexiTV
+   * AFFILIATE: freeSAT Slovensko
+   * AFFILIATE: GRAPE SC
+   * AFFILIATE: HD Kabel
+   * AFFILIATE: Kuki
+   * AFFILIATE: MARTICO
+   * AFFILIATE: Nej.cz
+   * AFFILIATE: NETBOX
+   * AFFILIATE: Satro
+   * AFFILIATE: SATT
+   * AFFILIATE: SELFNET
+   * AFFILIATE REDIRECT LOGIN: Skylink
+   * AFFILIATE: sledovanitv.cz s.r.o.
+   * AFFILIATE: Slovanet a.s.
+   * AFFILIATE: SWAN, a. s.
+   * AFFILIATE: Tesatel
+   * AFFILIATE: HBO GO special
+   * AFFILIATE: HBO GO Vip/Club Czech Republic
+   * AFFILIATE REDIRECT LOGIN: UPC CZ
+   * AFFILIATE: HBO Development Czech
+   * AFFILIATE: HBO GO VIP/Club Slovakia
 
 * Slovenija
-   * DIRECT D2C or AFFILIATE: HBO Slovenia
-   * Slovenija: A1 Slovenija
-   * Slovenija: Ario d.o.o.
-   * Slovenija: HBO GO Promo (si)
-   * Slovenija: HBO GO Vip/Club Slovenia
-   * Slovenija: KRS CATV Selnica-Ruše
-   * Slovenija: T-2 d.o.o.
-   * Slovenija: Telekom Slovenije
-   * Slovenija: Telemach
+   * DIRECT D2_C: HBO Slovenia
+   * AFFILIATE: A1 Slovenija
+   * AFFILIATE: Ario d.o.o.
+   * AFFILIATE: HBO GO Promo (si)
+   * AFFILIATE: HBO GO Vip/Club Slovenia
+   * AFFILIATE: KRS CATV Selnica-Ruše
+   * AFFILIATE: T-2 d.o.o.
+   * AFFILIATE: Telekom Slovenije
+   * AFFILIATE: Telemach
 
+# Nordic and Spain region
+
+Only 2DC direct subscription login
 
