@@ -272,5 +272,5 @@ Last update: 2020-04-07
 
 # Nordic and Spain region
 
-Only 2DC direct subscription login
+2DC direct subscription login
 
