@@ -44,16 +44,16 @@
 Last update: 2020-04-07
 
 * Bosnia and Herzegovina
-   * DIRECT OPERATOR D2C: HBO Bosnia and Herzegovina
+   * DIRECT D2C or AFFILIATE: HBO Bosnia and Herzegovina
    * Bosnia and Herzegovina: HBO Development Bosnia
    * Bosnia and Herzegovina: HBO GO VIP/Club Bosnia
    * Bosnia and Herzegovina: Telemach
    * Bosnia and Herzegovina: Telrad Net
 
 * Bulgaria
-   * DIRECT OPERATOR D2C: HBO Bulgaria
-   * DIRECT OPERATOR D2C: Telekabel
-   * DIRECT OPERATOR D2C: NET1
+   * DIRECT D2C or AFFILIATE: HBO Bulgaria
+   * DIRECT D2C or AFFILIATE: Telekabel
+   * DIRECT D2C or AFFILIATE: NET1
    * Bulgaria: A1
    * Bulgaria: HBO GO Vip/Club Bulgaria
    * Bulgaria: M SAT CABLE EAD
@@ -64,7 +64,7 @@ Last update: 2020-04-07
    * Bulgaria: Vivacom
 
 * Croatia
-   * DIRECT OPERATOR D2C: HBO Croatia
+   * DIRECT D2C or AFFILIATE: HBO Croatia
    * Croatia: A1
    * Croatia: bonbon
    * Croatia: evotv
@@ -75,10 +75,10 @@ Last update: 2020-04-07
    * Croatia: Simpa
 
 * Czech Republic
-   * DIRECT OPERATOR D2C: HBO Czech Republic
-   * DIRECT OPERATOR D2C: Vodafone Česká republika
-   * DIRECT OPERATOR D2C: Skylink CZ od 1.4.2020
-   * DIRECT OPERATOR D2C: UPC TV (OD 1.4.2020)
+   * DIRECT D2C or AFFILIATE: HBO Czech Republic
+   * DIRECT D2C or AFFILIATE: Vodafone Česká republika
+   * DIRECT D2C or AFFILIATE: Skylink CZ od 1.4.2020
+   * DIRECT D2C or AFFILIATE: UPC TV (OD 1.4.2020)
    * Czech Republic: freeSAT Česká republika
    * Czech Republic: Orange Slovensko, a.s.
    * Czech Republic: Slovak Telekom
@@ -117,7 +117,7 @@ Last update: 2020-04-07
    * Czech Republic: HBO GO VIP/Club Slovakia
 
 * Hungary
-   * DIRECT OPERATOR D2C: HBO Hungary
+   * DIRECT D2C or AFFILIATE: HBO Hungary
    * Hungary: DIGI
    * Hungary: Magyar Telekom Nyrt.
    * Hungary: Telenor MyTV
@@ -143,21 +143,21 @@ Last update: 2020-04-07
    * Hungary: HBO GO Vip/Club Hungary
 
 * Macedonia
-   * DIRECT OPERATOR D2C: HBO Macedonia
+   * DIRECT D2C or AFFILIATE: HBO Macedonia
    * Macedonia: HBO GO Vip/Club Macedonia
    * Macedonia: А1 Македонија
    * Macedonia: Македонски Телеком
 
 * Montenegro
-   * DIRECT OPERATOR D2C: HBO Montenegro
-   * DIRECT OPERATOR D2C: MTEL
+   * DIRECT D2C or AFFILIATE: HBO Montenegro
+   * DIRECT D2C or AFFILIATE: MTEL
    * Montenegro: Crnogorski Telekom
    * Montenegro: HBO GO VIP/Club Montenegro
    * Montenegro: Telemach
    * Montenegro: Telenor
 
 * Polonia
-   * DIRECT OPERATOR D2C: HBO Poland
+   * DIRECT D2C or AFFILIATE: HBO Poland
    * Polonia: Cyfrowy Polsat
    * Polonia: Canal+ Platforma
    * Polonia: Plus
@@ -186,13 +186,13 @@ Last update: 2020-04-07
    * Polonia: HBO GO Vip/Club Poland
 
 * Portugal
-   * DIRECT OPERATOR D2C: HBO Portugal
-   * DIRECT OPERATOR D2C: Vodafone TV
-   * DIRECT OPERATOR D2C: Vodafone Móvel
+   * DIRECT D2C or AFFILIATE: HBO Portugal
+   * DIRECT D2C or AFFILIATE: Vodafone TV
+   * DIRECT D2C or AFFILIATE: Vodafone Móvel
 
 * Romania
-   * DIRECT OPERATOR D2C: HBO Romania
-   * DIRECT OPERATOR D2C: Telekom Romania
+   * DIRECT D2C or AFFILIATE: HBO Romania
+   * DIRECT D2C or AFFILIATE: Telekom Romania
    * Romania: AKTA
    * Romania: HBO GO Vip/Club Romania
    * Romania: INES
@@ -209,9 +209,9 @@ Last update: 2020-04-07
    * Romania: Telekom Romania MyAccount
 
 * Serbia
-   * DIRECT OPERATOR D2C: HBO Serbia
-   * DIRECT OPERATOR D2C: Test RS 1
-   * DIRECT OPERATOR D2C: Supernova
+   * DIRECT D2C or AFFILIATE: HBO Serbia
+   * DIRECT D2C or AFFILIATE: Test RS 1
+   * DIRECT D2C or AFFILIATE: Supernova
    * Serbia: HBO GO Promo (rs)
    * Serbia: HBO GO Vip/Club Serbia
    * Serbia: SAT-TRAKT
@@ -220,8 +220,8 @@ Last update: 2020-04-07
    * Serbia: Telenor
 
 * Slovakia
-   * DIRECT OPERATOR D2C: HBO Slovakia
-   * DIRECT OPERATOR D2C: Skylink SK od 1.4.2020
+   * DIRECT D2C or AFFILIATE: HBO Slovakia
+   * DIRECT D2C or AFFILIATE: Skylink SK od 1.4.2020
    * Slovakia: freeSAT Česká republika
    * Slovakia: Orange Slovensko, a.s.
    * Slovakia: Slovak Telekom
@@ -260,7 +260,7 @@ Last update: 2020-04-07
    * Slovakia: HBO GO VIP/Club Slovakia
 
 * Slovenija
-   * DIRECT OPERATOR D2C: HBO Slovenia
+   * DIRECT D2C or AFFILIATE: HBO Slovenia
    * Slovenija: A1 Slovenija
    * Slovenija: Ario d.o.o.
    * Slovenija: HBO GO Promo (si)
@@ -269,3 +269,5 @@ Last update: 2020-04-07
    * Slovenija: T-2 d.o.o.
    * Slovenija: Telekom Slovenije
    * Slovenija: Telemach
+
+
