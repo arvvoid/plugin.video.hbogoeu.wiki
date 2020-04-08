@@ -233,6 +233,10 @@ Last update: 2020-04-08
 |Spain|HBO Subscription Spain|DIRECT|NORDIC/SPAIN|
 |Sweden|HBO Subscription Sweden|DIRECT|NORDIC/SPAIN|
 
+# Known issues
+
+* Romania: UPC Romania now renamed to Vodafone – servicii fixe si TV – SSO - Login type: AFFILIATE OAuth External (Redirect) API EU - Reported not working https://github.com/arvvoid/plugin.video.hbogoeu/issues/101
+
 
 
 
