@@ -20,7 +20,7 @@
 
 # Operator support list
 
-_Please note this list here gets updated from time to time and might not reflect accurately what's actually available and shown during the add-on setup. The list in the add-on during the setup gets pulled in real-time from the API and is accurate and always up to date._
+_Please note this list gets updated from time to time using a script and might not reflect accurately what's actually available and shown during the add-on setup. The list in the add-on during the setup gets pulled in real-time from the API and is accurate and always up to date._
 
 Last update: 2020-04-08
 
