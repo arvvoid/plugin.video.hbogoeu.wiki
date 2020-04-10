@@ -20,7 +20,8 @@
 
 # Operator support list
 
-_Please note this list gets updated weekly using an automated script and might not reflect accurately what's actually available at the time of reading. 
+_Please note this list gets updated weekly using an automated script. 
+
 The list in the add-on during the setup gets pulled in real-time from the API and is accurate and always up to date._
 
 <!--- BEGIN GENERATED --->
