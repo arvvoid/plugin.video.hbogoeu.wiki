@@ -35,6 +35,7 @@ Edit ABI for matrix:
 simply create a new tag and push the tag, example:
 
 `git tag 2.5.5`
+
 `git push --tags`
 
 Git actions on this repository will take care of all the rest
