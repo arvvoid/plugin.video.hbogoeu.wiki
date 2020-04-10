@@ -23,7 +23,7 @@
 _Please note this list gets updated from time to time using a script and might not reflect accurately what's actually available and shown during the add-on setup. The list in the add-on during the setup gets pulled in real-time from the API and is accurate and always up to date._
 
 <!--- BEGIN GENERATED --->
-Last update: 2020-04-08
+Last update: 2020-04-10
 
 |COUNTRY|OPERATOR|LOGIN TYPE|API
 |-------|--------|----------|---|
@@ -233,6 +233,7 @@ Last update: 2020-04-08
 |Slovenija|Telemach|AFFILIATE GATEWAY|EU|
 |Spain|HBO Subscription Spain|DIRECT|NORDIC/SPAIN|
 |Sweden|HBO Subscription Sweden|DIRECT|NORDIC/SPAIN|
+
 <!--- END GENERATED --->
 
 # Known issues
