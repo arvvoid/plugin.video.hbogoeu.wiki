@@ -23,7 +23,7 @@
 _Please note this list gets updated weekly using an automated script.<br>The list in the add-on during the setup gets pulled in real-time from the API and is accurate and always up to date._
 
 <!--- BEGIN GENERATED --->
-Last update: 2020-04-12
+Last update: 2020-04-19
 
 |COUNTRY|OPERATOR|LOGIN TYPE|API
 |-------|--------|----------|---|
@@ -176,7 +176,7 @@ Last update: 2020-04-12
 |Romania|Telekom Romania Business|AFFILIATE GATEWAY|EU|
 |Romania|Telekom Romania MyAccount|AFFILIATE OAuth External (Redirect)|EU|
 |Serbia|HBO Serbia|DIRECT (D2_C)|EU|
-|Serbia|Test RS 1|DIRECT (AFFILIATE)|EU|
+|Serbia|Orion Telekom|DIRECT (AFFILIATE)|EU|
 |Serbia|Supernova|DIRECT (AFFILIATE)|EU|
 |Serbia|HBO GO Promo (rs)|AFFILIATE GATEWAY|EU|
 |Serbia|HBO GO Vip/Club Serbia|AFFILIATE GATEWAY|EU|
