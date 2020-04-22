@@ -1,3 +1,5 @@
+You can help with the development and support the add-on in many different ways 😊
+
 1. Simply send a thank you via [forum](https://forum.kodi.tv/showthread.php?tid=339798) or mail, and provide feedback, is nice and appreciated.
 
 2. Reporting issues with well compiled bug reports including detailed logs (vital to improving the add-on)
