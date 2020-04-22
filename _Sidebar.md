@@ -5,6 +5,7 @@
 * [Guides](https://github.com/arvvoid/plugin.video.hbogoeu/wiki/Guides)
 * [Troubleshoot](https://github.com/arvvoid/plugin.video.hbogoeu/wiki/Troubleshoot)
 * [FAQ](https://github.com/arvvoid/plugin.video.hbogoeu/wiki/FAQ)
+* [Support the add-on](https://github.com/arvvoid/plugin.video.hbogoeu/wiki/How-to-support-the-add-on)
 
 Development
 
