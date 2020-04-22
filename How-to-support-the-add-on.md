@@ -10,7 +10,7 @@ You can help with the development and support the add-on in many different ways 
 
 5. Add a feature or fix an issue and send a pull request (help develop the add-on)
 
-6. Provide details and browser logs or implement an unsupported region (help develop the add-on)
+6. Provide browser logs of currently unsupported regions/operators or implement an unsupported region/operator (help develop the add-on)
 
 7. If you are a happy user and want to buy me a coffee for maintenance, support and the free time spent on this add-on you can do so.<br />
 Please note that this is **gratefully accepted** and a **nice incentive** but **_completely optional and brings no special benefits_**.
