@@ -1,16 +1,18 @@
 You can help with the development and support the add-on in many different ways 😊
 
-1. Simply send a thank you via [forum](https://forum.kodi.tv/showthread.php?tid=339798) or mail, and provide feedback, is nice and appreciated.
+1. Simply send a thank you via [forum](https://forum.kodi.tv/showthread.php?tid=339798) or mail, and provide feedback, it is nice and appreciated.
 
 2. Reporting issues with well compiled bug reports including detailed logs (vital to improving the add-on)
 
 3. Help with testing providing detailed test results (vital to improving the add-on)
 
-4. Add a feature or fix an issue and send a pull request (help develop the add-on)
+4. [Help translate the add-on in your language](https://github.com/arvvoid/plugin.video.hbogoeu/issues/3)
 
-5. Provide details and browser logs or implement an unsupported region (help develop the add-on)
+5. Add a feature or fix an issue and send a pull request (help develop the add-on)
 
-6. If you are a happy user and want to buy me a coffee for maintenance, support and the free time spent on this you can do so here.<br />
+6. Provide details and browser logs or implement an unsupported region (help develop the add-on)
+
+7. If you are a happy user and want to buy me a coffee for maintenance, support and the free time spent on this add-on you can do so.<br />
 Please note that this is **gratefully accepted** and a **nice incentive** but **_completely optional and brings no special benefits_**.
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://www.buymeacoffee.com/arvvoid" target="_blank"><img src="https://cdn.buymeacoffee.com/buttons/default-orange.png" alt="Buy Me A Coffee/Beer" style="height: 51px !important;width: 217px !important;" ></a>
