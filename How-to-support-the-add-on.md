@@ -20,3 +20,7 @@ You can help with the development and support the add-on in many different ways 
 Please note that this is **gratefully accepted** and a **nice incentive** but **_completely optional and brings no special benefits_**.
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://www.buymeacoffee.com/arvvoid" target="_blank"><img src="https://cdn.buymeacoffee.com/buttons/default-orange.png" alt="Buy Me A Coffee/Beer" style="height: 51px !important;width: 217px !important;" ></a>
+
+or
+
+Bitcoin donate: bc1ql55ceprp0q000l7hxfwzd0up2reuh80ehz0rts
