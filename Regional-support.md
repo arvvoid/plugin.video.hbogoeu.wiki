@@ -23,7 +23,7 @@
 _Please note this list gets updated weekly using an automated script.<br>The list in the add-on during the setup gets pulled in real-time from the API and is accurate and always up to date._
 
 <!--- BEGIN GENERATED --->
-Last update: 2020-04-19
+Last update: 2020-04-26
 
 |COUNTRY|OPERATOR|LOGIN TYPE|API
 |-------|--------|----------|---|
@@ -171,7 +171,7 @@ Last update: 2020-04-19
 |Romania|RCS RDS|AFFILIATE GATEWAY|EU|
 |Romania|TV SAT 2002|AFFILIATE GATEWAY|EU|
 |Romania|Vodafone|AFFILIATE GATEWAY|EU|
-|Romania|Vodafone – servicii fixe si TV – SSO|AFFILIATE OAuth External (Redirect)|EU|
+|Romania|Vodafone – servicii fixe si TV (fost UPC)|AFFILIATE OAuth External (Redirect)|EU|
 |Romania|Voucher HBOGO|AFFILIATE GATEWAY|EU|
 |Romania|Telekom Romania Business|AFFILIATE GATEWAY|EU|
 |Romania|Telekom Romania MyAccount|AFFILIATE OAuth External (Redirect)|EU|
