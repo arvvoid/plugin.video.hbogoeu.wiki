@@ -6,11 +6,11 @@ An [automated script (GitHub action)](https://github.com/arvvoid/plugin.video.hb
 (the difference is only in the xbmc.python version in addon.xml).
 
 see also:
-[Make guide](https://github.com/arvvoid/plugin.video.hbogoeu/wiki/Make-guide)
-[Publish GitHub action workflow for this Project](https://github.com/arvvoid/plugin.video.hbogoeu/blob/master/.github/workflows/publish.yml)
-[action-kodi-addon-checker](https://github.com/xbmc/action-kodi-addon-checker)
-[action-kodi-addon-submitter](https://github.com/xbmc/action-kodi-addon-submitter)
-[Kodi add-on submitter](https://github.com/romanvm/kodi-addon-submitter)
+* [Make guide](https://github.com/arvvoid/plugin.video.hbogoeu/wiki/Make-guide)
+* [Publish GitHub action workflow for this Project](https://github.com/arvvoid/plugin.video.hbogoeu/blob/master/.github/workflows/publish.yml)
+* [action-kodi-addon-checker](https://github.com/xbmc/action-kodi-addon-checker)
+* [action-kodi-addon-submitter](https://github.com/xbmc/action-kodi-addon-submitter)
+* [Kodi add-on submitter](https://github.com/romanvm/kodi-addon-submitter)
          
 ## Instructions/memo for repository maintainer:
 
