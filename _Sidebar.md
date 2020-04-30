@@ -10,7 +10,7 @@
 Development
 
 * [Structure](https://github.com/arvvoid/plugin.video.hbogoeu/wiki/Development:-Structure)
-* [Make guide](https://github.com/arvvoid/plugin.video.hbogoeu/wiki/Make-guide)
+* [Make guide](https://github.com/arvvoid/plugin.video.hbogoeu/wiki/Development:-Make-guide)
 * [Releases](https://github.com/arvvoid/plugin.video.hbogoeu/wiki/Development:-Releases)
 * [API EU](https://github.com/arvvoid/plugin.video.hbogoeu/wiki/API-EU)
 * [API Nordic+Spain](https://github.com/arvvoid/plugin.video.hbogoeu/wiki/API-Nordic-Spain)
