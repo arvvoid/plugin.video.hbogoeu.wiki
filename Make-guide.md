@@ -1,11 +1,11 @@
 At the moment Kodi 18.x Leia is the stable release and the code after operations will always return to those defaults.
 
-make is a utility for building and maintaining from source code. It's available on Unix-like operating systems.
-This source includes a makefile so make can be used locally or on CI with the source.
+On Unix-like operating systems, `make` is a utility for building and maintaining from source code.
+This source includes a makefile so `make` can be used locally (on compatible operating systems/environments) or in CI/CD workflows.
 
 Depending on the system you are on you need this installed to use all this command:
 
-(If you get errors you might miss some of this dependency)
+(If you get errors you might miss some of this dependencies)
 
 * libxml2-utils (on Ubuntu/Debian sudo apt -y install libxml2-utils)
 * gettext (on Ubuntu/Debian sudo apt -y install gettext)
