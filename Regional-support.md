@@ -23,7 +23,7 @@
 _Please note this list gets updated weekly using an automated script.<br>The list in the add-on during the setup gets pulled in real-time from the API and is accurate and always up to date._
 
 <!--- BEGIN GENERATED --->
-Last update: 2020-05-10
+Last update: 2020-05-17
 
 |COUNTRY|OPERATOR|LOGIN TYPE|API
 |-------|--------|----------|---|
@@ -161,6 +161,7 @@ Last update: 2020-05-10
 |Portugal|Vodafone Móvel|DIRECT (AFFILIATE)|EU|
 |Romania|HBO Romania|DIRECT (D2_C)|EU|
 |Romania|Telekom Romania|DIRECT (AFFILIATE)|EU|
+|Romania|Test RO1|DIRECT (AFFILIATE)|EU|
 |Romania|AKTA|AFFILIATE GATEWAY|EU|
 |Romania|HBO GO Vip/Club Romania|AFFILIATE GATEWAY|EU|
 |Romania|INES|AFFILIATE GATEWAY|EU|
