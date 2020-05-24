@@ -23,7 +23,7 @@
 _Please note this list gets updated weekly using an automated script.<br>The list in the add-on during the setup gets pulled in real-time from the API and is accurate and always up to date._
 
 <!--- BEGIN GENERATED --->
-Last update: 2020-05-17
+Last update: 2020-05-24
 
 |COUNTRY|OPERATOR|LOGIN TYPE|API
 |-------|--------|----------|---|
@@ -161,7 +161,7 @@ Last update: 2020-05-17
 |Portugal|Vodafone Móvel|DIRECT (AFFILIATE)|EU|
 |Romania|HBO Romania|DIRECT (D2_C)|EU|
 |Romania|Telekom Romania|DIRECT (AFFILIATE)|EU|
-|Romania|Test RO1|DIRECT (AFFILIATE)|EU|
+|Romania|Vodafone – servicii fixe si TV|DIRECT (AFFILIATE)|EU|
 |Romania|AKTA|AFFILIATE GATEWAY|EU|
 |Romania|HBO GO Vip/Club Romania|AFFILIATE GATEWAY|EU|
 |Romania|INES|AFFILIATE GATEWAY|EU|
@@ -172,10 +172,10 @@ Last update: 2020-05-17
 |Romania|RCS RDS|AFFILIATE GATEWAY|EU|
 |Romania|TV SAT 2002|AFFILIATE GATEWAY|EU|
 |Romania|Vodafone|AFFILIATE GATEWAY|EU|
-|Romania|Vodafone – servicii fixe si TV (fost UPC)|AFFILIATE OAuth External (Redirect)|EU|
 |Romania|Voucher HBOGO|AFFILIATE GATEWAY|EU|
 |Romania|Telekom Romania Business|AFFILIATE GATEWAY|EU|
 |Romania|Telekom Romania MyAccount|AFFILIATE OAuth External (Redirect)|EU|
+|Romania|Vodafone – servicii fixe si TV (fost UPC)|AFFILIATE OAuth External (Redirect)|EU|
 |Serbia|HBO Serbia|DIRECT (D2_C)|EU|
 |Serbia|Orion Telekom|DIRECT (AFFILIATE)|EU|
 |Serbia|Supernova|DIRECT (AFFILIATE)|EU|
