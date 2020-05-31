@@ -23,7 +23,7 @@
 _Please note this list gets updated weekly using an automated script.<br>The list in the add-on during the setup gets pulled in real-time from the API and is accurate and always up to date._
 
 <!--- BEGIN GENERATED --->
-Last update: 2020-05-24
+Last update: 2020-05-31
 
 |COUNTRY|OPERATOR|LOGIN TYPE|API
 |-------|--------|----------|---|
@@ -163,13 +163,13 @@ Last update: 2020-05-24
 |Romania|Telekom Romania|DIRECT (AFFILIATE)|EU|
 |Romania|Vodafone – servicii fixe si TV|DIRECT (AFFILIATE)|EU|
 |Romania|AKTA|AFFILIATE GATEWAY|EU|
+|Romania|DIGI / RCS & RDS|AFFILIATE GATEWAY|EU|
 |Romania|HBO GO Vip/Club Romania|AFFILIATE GATEWAY|EU|
 |Romania|INES|AFFILIATE GATEWAY|EU|
 |Romania|INTERSAT|AFFILIATE GATEWAY|EU|
 |Romania|Metropolitan|AFFILIATE GATEWAY|EU|
 |Romania|NextGen Communications|AFFILIATE GATEWAY|EU|
 |Romania|Orange Romania|AFFILIATE GATEWAY|EU|
-|Romania|RCS RDS|AFFILIATE GATEWAY|EU|
 |Romania|TV SAT 2002|AFFILIATE GATEWAY|EU|
 |Romania|Vodafone|AFFILIATE GATEWAY|EU|
 |Romania|Voucher HBOGO|AFFILIATE GATEWAY|EU|
