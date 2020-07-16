@@ -240,7 +240,7 @@ Last update: 2020-07-12
 
 # Known issues
 
-* Romania: UPC Romania now renamed to Vodafone – servicii fixe si TV – SSO - Login type: AFFILIATE OAuth External (Redirect) API EU - Reported not working https://github.com/arvvoid/plugin.video.hbogoeu/issues/101
+* Romania: UPC Romania now renamed to "Vodafone – servicii fixe si TV (fost UPC)" - Login type: AFFILIATE OAuth External (Redirect) API EU - Reported not working https://github.com/arvvoid/plugin.video.hbogoeu/issues/101, use "Vodafone – servicii fixe si TV" (DIRECT login) instead, make sure it works on the official website first.
 
 
 
