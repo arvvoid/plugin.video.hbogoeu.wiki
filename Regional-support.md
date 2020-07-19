@@ -23,7 +23,7 @@
 _Please note this list gets updated weekly using an automated script.<br>The list in the add-on during the setup gets pulled in real-time from the API and is accurate and always up to date._
 
 <!--- BEGIN GENERATED --->
-Last update: 2020-07-12
+Last update: 2020-07-19
 
 |COUNTRY|OPERATOR|LOGIN TYPE|API
 |-------|--------|----------|---|
@@ -55,14 +55,13 @@ Last update: 2020-07-12
 |Czech Republic|HBO Czech Republic|DIRECT (D2_C)|EU|
 |Czech Republic|Vodafone Česká republika|DIRECT (AFFILIATE)|EU|
 |Czech Republic|Skylink CZ od 1.4.2020|DIRECT (AFFILIATE)|EU|
-|Czech Republic|UPC TV (OD 1.4.2020)|DIRECT (AFFILIATE)|EU|
+|Czech Republic|UPC TV|DIRECT (AFFILIATE)|EU|
 |Czech Republic|freeSAT Česká republika|AFFILIATE GATEWAY|EU|
 |Czech Republic|Orange Slovensko, a.s.|AFFILIATE GATEWAY|EU|
 |Czech Republic|Slovak Telekom|AFFILIATE GATEWAY|EU|
 |Czech Republic|Lepší.TV|AFFILIATE GATEWAY|EU|
 |Czech Republic|O2 CZ|AFFILIATE GATEWAY|EU|
 |Czech Republic|O2 Slovensko|AFFILIATE GATEWAY|EU|
-|Czech Republic|RIO Media|AFFILIATE GATEWAY|EU|
 |Czech Republic|UPC BROADBAND SLOVAKIA|AFFILIATE GATEWAY|EU|
 |Czech Republic|AIM|AFFILIATE GATEWAY|EU|
 |Czech Republic|T-Mobile Czech Republic a.s.|AFFILIATE GATEWAY|EU|
@@ -89,7 +88,6 @@ Last update: 2020-07-12
 |Czech Republic|Tesatel|AFFILIATE GATEWAY|EU|
 |Czech Republic|HBO GO special|AFFILIATE GATEWAY|EU|
 |Czech Republic|HBO GO Vip/Club Czech Republic|AFFILIATE GATEWAY|EU|
-|Czech Republic|UPC CZ|AFFILIATE OAuth External (Redirect)|EU|
 |Czech Republic|HBO Development Czech|AFFILIATE GATEWAY|EU|
 |Czech Republic|HBO GO VIP/Club Slovakia|AFFILIATE GATEWAY|EU|
 |Denmark|HBO Subscription Denmark|DIRECT|NORDIC/SPAIN|
@@ -194,7 +192,6 @@ Last update: 2020-07-12
 |Slovakia|Lepší.TV|AFFILIATE GATEWAY|EU|
 |Slovakia|O2 CZ|AFFILIATE GATEWAY|EU|
 |Slovakia|O2 Slovensko|AFFILIATE GATEWAY|EU|
-|Slovakia|RIO Media|AFFILIATE GATEWAY|EU|
 |Slovakia|UPC BROADBAND SLOVAKIA|AFFILIATE GATEWAY|EU|
 |Slovakia|AIM|AFFILIATE GATEWAY|EU|
 |Slovakia|T-Mobile Czech Republic a.s.|AFFILIATE GATEWAY|EU|
@@ -221,7 +218,6 @@ Last update: 2020-07-12
 |Slovakia|Tesatel|AFFILIATE GATEWAY|EU|
 |Slovakia|HBO GO special|AFFILIATE GATEWAY|EU|
 |Slovakia|HBO GO Vip/Club Czech Republic|AFFILIATE GATEWAY|EU|
-|Slovakia|UPC CZ|AFFILIATE OAuth External (Redirect)|EU|
 |Slovakia|HBO Development Czech|AFFILIATE GATEWAY|EU|
 |Slovakia|HBO GO VIP/Club Slovakia|AFFILIATE GATEWAY|EU|
 |Slovenija|HBO Slovenia|DIRECT (D2_C)|EU|
