@@ -23,7 +23,7 @@
 _Please note this list gets updated weekly using an automated script.<br>The list in the add-on during the setup gets pulled in real-time from the API and is accurate and always up to date._
 
 <!--- BEGIN GENERATED --->
-Last update: 2020-07-19
+Last update: 2020-07-26
 
 |COUNTRY|OPERATOR|LOGIN TYPE|API
 |-------|--------|----------|---|
@@ -46,7 +46,7 @@ Last update: 2020-07-19
 |Croatia|HBO Croatia|DIRECT (D2_C)|EU|
 |Croatia|A1|AFFILIATE GATEWAY|EU|
 |Croatia|bonbon|AFFILIATE GATEWAY|EU|
-|Croatia|evotv|AFFILIATE GATEWAY|EU|
+|Croatia|EVOtv|AFFILIATE GATEWAY|EU|
 |Croatia|HBO GO Vip/Club Croatia|AFFILIATE GATEWAY|EU|
 |Croatia|Hrvatski Telekom d.d.|AFFILIATE GATEWAY|EU|
 |Croatia|Iskon Internet d.d.|AFFILIATE GATEWAY|EU|
@@ -129,6 +129,7 @@ Last update: 2020-07-19
 |Norway|HBO Subscription Norway|DIRECT|NORDIC/SPAIN|
 |Polonia|HBO Poland|DIRECT (D2_C)|EU|
 |Polonia|Orange Flex|DIRECT (AFFILIATE)|EU|
+|Polonia|TEST PL 2|DIRECT (AFFILIATE)|EU|
 |Polonia|Cyfrowy Polsat|AFFILIATE OAuth External (Redirect)|EU|
 |Polonia|Canal+ Platforma|AFFILIATE GATEWAY|EU|
 |Polonia|Plus|AFFILIATE GATEWAY|EU|
