@@ -18,6 +18,7 @@ You can help with the development and support the add-on in many different ways 
 
 9. If you are a happy user and want to buy me a coffee for maintenance, support and the free time spent on this add-on you can do so.<br />
 Please note that this is **gratefully accepted** and a **nice incentive** but **_completely optional and brings no special benefits_**.
+For donations > 20EUR if you leave your GitHub username I will add to the [All Contributors](https://github.com/arvvoid/plugin.video.hbogoeu#contributors-) list for financial support.
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://www.buymeacoffee.com/arvvoid" target="_blank"><img src="https://cdn.buymeacoffee.com/buttons/default-orange.png" alt="Buy Me A Coffee/Beer" style="height: 51px !important;width: 217px !important;" ></a>
 
