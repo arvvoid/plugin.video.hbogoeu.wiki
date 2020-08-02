@@ -23,7 +23,7 @@
 _Please note this list gets updated weekly using an automated script.<br>The list in the add-on during the setup gets pulled in real-time from the API and is accurate and always up to date._
 
 <!--- BEGIN GENERATED --->
-Last update: 2020-07-26
+Last update: 2020-08-02
 
 |COUNTRY|OPERATOR|LOGIN TYPE|API
 |-------|--------|----------|---|
@@ -54,7 +54,7 @@ Last update: 2020-07-26
 |Croatia|Simpa|AFFILIATE GATEWAY|EU|
 |Czech Republic|HBO Czech Republic|DIRECT (D2_C)|EU|
 |Czech Republic|Vodafone Česká republika|DIRECT (AFFILIATE)|EU|
-|Czech Republic|Skylink CZ od 1.4.2020|DIRECT (AFFILIATE)|EU|
+|Czech Republic|Skylink CZ|DIRECT (AFFILIATE)|EU|
 |Czech Republic|UPC TV|DIRECT (AFFILIATE)|EU|
 |Czech Republic|freeSAT Česká republika|AFFILIATE GATEWAY|EU|
 |Czech Republic|Orange Slovensko, a.s.|AFFILIATE GATEWAY|EU|
@@ -81,7 +81,6 @@ Last update: 2020-07-26
 |Czech Republic|Satro|AFFILIATE GATEWAY|EU|
 |Czech Republic|SATT|AFFILIATE GATEWAY|EU|
 |Czech Republic|SELFNET|AFFILIATE GATEWAY|EU|
-|Czech Republic|Skylink|AFFILIATE OAuth External (Redirect)|EU|
 |Czech Republic|sledovanitv.cz s.r.o.|AFFILIATE GATEWAY|EU|
 |Czech Republic|Slovanet a.s.|AFFILIATE GATEWAY|EU|
 |Czech Republic|SWAN, a. s.|AFFILIATE GATEWAY|EU|
@@ -186,7 +185,7 @@ Last update: 2020-07-26
 |Serbia|Telekom Srbija|AFFILIATE GATEWAY|EU|
 |Serbia|Telenor|AFFILIATE GATEWAY|EU|
 |Slovakia|HBO Slovakia|DIRECT (D2_C)|EU|
-|Slovakia|Skylink SK od 1.4.2020|DIRECT (AFFILIATE)|EU|
+|Slovakia|Skylink SK|DIRECT (AFFILIATE)|EU|
 |Slovakia|freeSAT Česká republika|AFFILIATE GATEWAY|EU|
 |Slovakia|Orange Slovensko, a.s.|AFFILIATE GATEWAY|EU|
 |Slovakia|Slovak Telekom|AFFILIATE GATEWAY|EU|
@@ -212,7 +211,6 @@ Last update: 2020-07-26
 |Slovakia|Satro|AFFILIATE GATEWAY|EU|
 |Slovakia|SATT|AFFILIATE GATEWAY|EU|
 |Slovakia|SELFNET|AFFILIATE GATEWAY|EU|
-|Slovakia|Skylink|AFFILIATE OAuth External (Redirect)|EU|
 |Slovakia|sledovanitv.cz s.r.o.|AFFILIATE GATEWAY|EU|
 |Slovakia|Slovanet a.s.|AFFILIATE GATEWAY|EU|
 |Slovakia|SWAN, a. s.|AFFILIATE GATEWAY|EU|
