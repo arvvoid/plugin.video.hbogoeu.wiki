@@ -23,7 +23,7 @@
 _Please note this list gets updated weekly using an automated script.<br>The list in the add-on during the setup gets pulled in real-time from the API and is accurate and always up to date._
 
 <!--- BEGIN GENERATED --->
-Last update: 2020-08-02
+Last update: 2020-08-09
 
 |COUNTRY|OPERATOR|LOGIN TYPE|API
 |-------|--------|----------|---|
@@ -128,7 +128,7 @@ Last update: 2020-08-02
 |Norway|HBO Subscription Norway|DIRECT|NORDIC/SPAIN|
 |Polonia|HBO Poland|DIRECT (D2_C)|EU|
 |Polonia|Orange Flex|DIRECT (AFFILIATE)|EU|
-|Polonia|TEST PL 2|DIRECT (AFFILIATE)|EU|
+|Polonia|IPLA|DIRECT (AFFILIATE)|EU|
 |Polonia|Cyfrowy Polsat|AFFILIATE OAuth External (Redirect)|EU|
 |Polonia|Canal+ Platforma|AFFILIATE GATEWAY|EU|
 |Polonia|Plus|AFFILIATE GATEWAY|EU|
@@ -166,7 +166,6 @@ Last update: 2020-08-02
 |Romania|HBO GO Vip/Club Romania|AFFILIATE GATEWAY|EU|
 |Romania|INES|AFFILIATE GATEWAY|EU|
 |Romania|INTERSAT|AFFILIATE GATEWAY|EU|
-|Romania|Metropolitan|AFFILIATE GATEWAY|EU|
 |Romania|NextGen Communications|AFFILIATE GATEWAY|EU|
 |Romania|Orange Romania|AFFILIATE GATEWAY|EU|
 |Romania|TV SAT 2002|AFFILIATE GATEWAY|EU|
