@@ -23,7 +23,7 @@
 _Please note this list gets updated weekly using an automated script.<br>The list in the add-on during the setup gets pulled in real-time from the API and is accurate and always up to date._
 
 <!--- BEGIN GENERATED --->
-Last update: 2020-08-30
+Last update: 2020-09-06
 
 |COUNTRY|OPERATOR|LOGIN TYPE|API
 |-------|--------|----------|---|
@@ -67,7 +67,6 @@ Last update: 2020-08-30
 |Czech Republic|T-Mobile Czech Republic a.s.|AFFILIATE GATEWAY|EU|
 |Czech Republic|Antik Telecom|AFFILIATE GATEWAY|EU|
 |Czech Republic|CentroNet, a. s.|AFFILIATE GATEWAY|EU|
-|Czech Republic|DIGI CZ s. r. o.|AFFILIATE GATEWAY|EU|
 |Czech Republic|DIGI SLOVAKIA s.r.o.|AFFILIATE GATEWAY|EU|
 |Czech Republic|FixPro|AFFILIATE GATEWAY|EU|
 |Czech Republic|flexiTV|AFFILIATE GATEWAY|EU|
@@ -84,8 +83,8 @@ Last update: 2020-08-30
 |Czech Republic|sledovanitv.cz s.r.o.|AFFILIATE GATEWAY|EU|
 |Czech Republic|Slovanet a.s.|AFFILIATE GATEWAY|EU|
 |Czech Republic|SWAN, a. s.|AFFILIATE GATEWAY|EU|
+|Czech Republic|Telly s. r. o.|AFFILIATE GATEWAY|EU|
 |Czech Republic|Tesatel|AFFILIATE GATEWAY|EU|
-|Czech Republic|HBO GO special|AFFILIATE GATEWAY|EU|
 |Czech Republic|HBO GO Vip/Club Czech Republic|AFFILIATE GATEWAY|EU|
 |Czech Republic|HBO Development Czech|AFFILIATE GATEWAY|EU|
 |Czech Republic|HBO GO VIP/Club Slovakia|AFFILIATE GATEWAY|EU|
@@ -152,8 +151,6 @@ Last update: 2020-08-30
 |Polonia|Dialog|AFFILIATE GATEWAY|EU|
 |Polonia|Internetia|AFFILIATE GATEWAY|EU|
 |Polonia|Petrotel|AFFILIATE GATEWAY|EU|
-|Polonia|Cinema City – promocja|AFFILIATE GATEWAY|EU|
-|Polonia|Samsung - promocja|AFFILIATE GATEWAY|EU|
 |Polonia|Player+|AFFILIATE GATEWAY|EU|
 |Polonia|HBO GO Vip/Club Poland|AFFILIATE GATEWAY|EU|
 |Portugal|HBO Portugal|DIRECT (D2_C)|EU|
@@ -171,14 +168,11 @@ Last update: 2020-08-30
 |Romania|Orange Romania|AFFILIATE GATEWAY|EU|
 |Romania|TV SAT 2002|AFFILIATE GATEWAY|EU|
 |Romania|Vodafone|AFFILIATE GATEWAY|EU|
-|Romania|Voucher HBOGO|AFFILIATE GATEWAY|EU|
 |Romania|Telekom Romania Business|AFFILIATE GATEWAY|EU|
 |Romania|Telekom Romania MyAccount|AFFILIATE OAuth External (Redirect)|EU|
-|Romania|Vodafone – servicii fixe si TV (fost UPC)|AFFILIATE OAuth External (Redirect)|EU|
 |Serbia|HBO Serbia|DIRECT (D2_C)|EU|
 |Serbia|Orion Telekom|DIRECT (AFFILIATE)|EU|
 |Serbia|Supernova|DIRECT (AFFILIATE)|EU|
-|Serbia|HBO GO Promo (rs)|AFFILIATE GATEWAY|EU|
 |Serbia|HBO GO Vip/Club Serbia|AFFILIATE GATEWAY|EU|
 |Serbia|SAT-TRAKT|AFFILIATE GATEWAY|EU|
 |Serbia|SBB|AFFILIATE GATEWAY|EU|
@@ -197,7 +191,6 @@ Last update: 2020-08-30
 |Slovakia|T-Mobile Czech Republic a.s.|AFFILIATE GATEWAY|EU|
 |Slovakia|Antik Telecom|AFFILIATE GATEWAY|EU|
 |Slovakia|CentroNet, a. s.|AFFILIATE GATEWAY|EU|
-|Slovakia|DIGI CZ s. r. o.|AFFILIATE GATEWAY|EU|
 |Slovakia|DIGI SLOVAKIA s.r.o.|AFFILIATE GATEWAY|EU|
 |Slovakia|FixPro|AFFILIATE GATEWAY|EU|
 |Slovakia|flexiTV|AFFILIATE GATEWAY|EU|
@@ -214,15 +207,14 @@ Last update: 2020-08-30
 |Slovakia|sledovanitv.cz s.r.o.|AFFILIATE GATEWAY|EU|
 |Slovakia|Slovanet a.s.|AFFILIATE GATEWAY|EU|
 |Slovakia|SWAN, a. s.|AFFILIATE GATEWAY|EU|
+|Slovakia|Telly s. r. o.|AFFILIATE GATEWAY|EU|
 |Slovakia|Tesatel|AFFILIATE GATEWAY|EU|
-|Slovakia|HBO GO special|AFFILIATE GATEWAY|EU|
 |Slovakia|HBO GO Vip/Club Czech Republic|AFFILIATE GATEWAY|EU|
 |Slovakia|HBO Development Czech|AFFILIATE GATEWAY|EU|
 |Slovakia|HBO GO VIP/Club Slovakia|AFFILIATE GATEWAY|EU|
 |Slovenija|HBO Slovenia|DIRECT (D2_C)|EU|
 |Slovenija|A1 Slovenija|AFFILIATE GATEWAY|EU|
 |Slovenija|Ario d.o.o.|AFFILIATE GATEWAY|EU|
-|Slovenija|HBO GO Promo (si)|AFFILIATE GATEWAY|EU|
 |Slovenija|HBO GO Vip/Club Slovenia|AFFILIATE GATEWAY|EU|
 |Slovenija|KRS CATV Selnica-Ruše|AFFILIATE GATEWAY|EU|
 |Slovenija|T-2 d.o.o.|AFFILIATE GATEWAY|EU|
