@@ -23,7 +23,7 @@
 _Please note this list gets updated weekly using an automated script.<br>The list in the add-on during the setup gets pulled in real-time from the API and is accurate and always up to date._
 
 <!--- BEGIN GENERATED --->
-Last update: 2020-09-06
+Last update: 2020-09-13
 
 |COUNTRY|OPERATOR|LOGIN TYPE|API
 |-------|--------|----------|---|
@@ -114,6 +114,7 @@ Last update: 2020-09-06
 |Hungary|Vidanet Zrt.|AFFILIATE GATEWAY|EU|
 |Hungary|HBO Development Hungary|AFFILIATE GATEWAY|EU|
 |Hungary|HBO GO Vip/Club Hungary|AFFILIATE GATEWAY|EU|
+|Hungary|B2B Test|AFFILIATE GATEWAY|EU|
 |Macedonia|HBO Macedonia|DIRECT (D2_C)|EU|
 |Macedonia|HBO GO Vip/Club Macedonia|AFFILIATE GATEWAY|EU|
 |Macedonia|А1 Македонија|AFFILIATE GATEWAY|EU|
@@ -159,6 +160,7 @@ Last update: 2020-09-06
 |Romania|HBO Romania|DIRECT (D2_C)|EU|
 |Romania|Telekom Romania|DIRECT (AFFILIATE)|EU|
 |Romania|Vodafone – servicii fixe si TV|DIRECT (AFFILIATE)|EU|
+|Romania|Test RO 1|DIRECT (AFFILIATE)|EU|
 |Romania|AKTA|AFFILIATE GATEWAY|EU|
 |Romania|DIGI / RCS & RDS|AFFILIATE GATEWAY|EU|
 |Romania|HBO GO Vip/Club Romania|AFFILIATE GATEWAY|EU|
