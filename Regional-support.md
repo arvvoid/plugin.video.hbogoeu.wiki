@@ -23,7 +23,7 @@
 _Please note this list gets updated weekly using an automated script.<br>The list in the add-on during the setup gets pulled in real-time from the API and is accurate and always up to date._
 
 <!--- BEGIN GENERATED --->
-Last update: 2020-09-13
+Last update: 2020-09-20
 
 |COUNTRY|OPERATOR|LOGIN TYPE|API
 |-------|--------|----------|---|
@@ -106,7 +106,6 @@ Last update: 2020-09-13
 |Hungary|Klapka Lakásszövetkezet|AFFILIATE GATEWAY|EU|
 |Hungary|Lát-Sat Kft.|AFFILIATE GATEWAY|EU|
 |Hungary|Micro-Wave kft.|AFFILIATE GATEWAY|EU|
-|Hungary|MinDig TV Extra|AFFILIATE GATEWAY|EU|
 |Hungary|PARISAT|AFFILIATE GATEWAY|EU|
 |Hungary|PR-TELECOM|AFFILIATE GATEWAY|EU|
 |Hungary|TARR Kft|AFFILIATE GATEWAY|EU|
@@ -114,7 +113,6 @@ Last update: 2020-09-13
 |Hungary|Vidanet Zrt.|AFFILIATE GATEWAY|EU|
 |Hungary|HBO Development Hungary|AFFILIATE GATEWAY|EU|
 |Hungary|HBO GO Vip/Club Hungary|AFFILIATE GATEWAY|EU|
-|Hungary|B2B Test|AFFILIATE GATEWAY|EU|
 |Macedonia|HBO Macedonia|DIRECT (D2_C)|EU|
 |Macedonia|HBO GO Vip/Club Macedonia|AFFILIATE GATEWAY|EU|
 |Macedonia|А1 Македонија|AFFILIATE GATEWAY|EU|
@@ -129,7 +127,7 @@ Last update: 2020-09-13
 |Polonia|HBO Poland|DIRECT (D2_C)|EU|
 |Polonia|Orange Flex|DIRECT (AFFILIATE)|EU|
 |Polonia|IPLA|DIRECT (AFFILIATE)|EU|
-|Polonia|Test PL 1|DIRECT (AFFILIATE)|EU|
+|Polonia|Cyfrowy Polsat (Od 15.09.2020)|DIRECT (AFFILIATE)|EU|
 |Polonia|Cyfrowy Polsat|AFFILIATE OAuth External (Redirect)|EU|
 |Polonia|Canal+ Platforma|AFFILIATE GATEWAY|EU|
 |Polonia|Plus|AFFILIATE GATEWAY|EU|
