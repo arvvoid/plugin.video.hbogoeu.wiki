@@ -23,11 +23,12 @@
 _Please note this list gets updated weekly using an automated script.<br>The list in the add-on during the setup gets pulled in real-time from the API and is accurate and always up to date._
 
 <!--- BEGIN GENERATED --->
-Last update: 2020-09-27
+Last update: 2020-10-04
 
 |COUNTRY|OPERATOR|LOGIN TYPE|API
 |-------|--------|----------|---|
 |Bosnia and Herzegovina|HBO Bosnia and Herzegovina|DIRECT (D2_C)|EU|
+|Bosnia and Herzegovina|Test BH 1|DIRECT (AFFILIATE)|EU|
 |Bosnia and Herzegovina|HBO Development Bosnia|AFFILIATE GATEWAY|EU|
 |Bosnia and Herzegovina|HBO GO VIP/Club Bosnia|AFFILIATE GATEWAY|EU|
 |Bosnia and Herzegovina|Telemach|AFFILIATE GATEWAY|EU|
@@ -84,13 +85,13 @@ Last update: 2020-09-27
 |Czech Republic|Slovanet a.s.|AFFILIATE GATEWAY|EU|
 |Czech Republic|SWAN, a. s.|AFFILIATE GATEWAY|EU|
 |Czech Republic|Telly s. r. o.|AFFILIATE GATEWAY|EU|
-|Czech Republic|Tesatel|AFFILIATE GATEWAY|EU|
 |Czech Republic|HBO GO Vip/Club Czech Republic|AFFILIATE GATEWAY|EU|
 |Czech Republic|HBO Development Czech|AFFILIATE GATEWAY|EU|
 |Czech Republic|HBO GO VIP/Club Slovakia|AFFILIATE GATEWAY|EU|
 |Denmark|HBO Subscription Denmark|DIRECT|NORDIC/SPAIN|
 |Finland|HBO Subscription Finland|DIRECT|NORDIC/SPAIN|
 |Hungary|HBO Hungary|DIRECT (D2_C)|EU|
+|Hungary|B2B Test|DIRECT (AFFILIATE)|EU|
 |Hungary|DIGI|AFFILIATE GATEWAY|EU|
 |Hungary|Magyar Telekom Nyrt.|AFFILIATE GATEWAY|EU|
 |Hungary|Telenor MyTV|AFFILIATE GATEWAY|EU|
@@ -158,7 +159,7 @@ Last update: 2020-09-27
 |Romania|HBO Romania|DIRECT (D2_C)|EU|
 |Romania|Telekom Romania|DIRECT (AFFILIATE)|EU|
 |Romania|Vodafone – servicii fixe si TV|DIRECT (AFFILIATE)|EU|
-|Romania|Test RO 1|DIRECT (AFFILIATE)|EU|
+|Romania|Focus Sat|DIRECT (AFFILIATE)|EU|
 |Romania|AKTA|AFFILIATE GATEWAY|EU|
 |Romania|DIGI / RCS & RDS|AFFILIATE GATEWAY|EU|
 |Romania|HBO GO Vip/Club Romania|AFFILIATE GATEWAY|EU|
@@ -208,7 +209,6 @@ Last update: 2020-09-27
 |Slovakia|Slovanet a.s.|AFFILIATE GATEWAY|EU|
 |Slovakia|SWAN, a. s.|AFFILIATE GATEWAY|EU|
 |Slovakia|Telly s. r. o.|AFFILIATE GATEWAY|EU|
-|Slovakia|Tesatel|AFFILIATE GATEWAY|EU|
 |Slovakia|HBO GO Vip/Club Czech Republic|AFFILIATE GATEWAY|EU|
 |Slovakia|HBO Development Czech|AFFILIATE GATEWAY|EU|
 |Slovakia|HBO GO VIP/Club Slovakia|AFFILIATE GATEWAY|EU|
