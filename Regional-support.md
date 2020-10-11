@@ -23,7 +23,7 @@
 _Please note this list gets updated weekly using an automated script.<br>The list in the add-on during the setup gets pulled in real-time from the API and is accurate and always up to date._
 
 <!--- BEGIN GENERATED --->
-Last update: 2020-10-04
+Last update: 2020-10-11
 
 |COUNTRY|OPERATOR|LOGIN TYPE|API
 |-------|--------|----------|---|
@@ -91,7 +91,6 @@ Last update: 2020-10-04
 |Denmark|HBO Subscription Denmark|DIRECT|NORDIC/SPAIN|
 |Finland|HBO Subscription Finland|DIRECT|NORDIC/SPAIN|
 |Hungary|HBO Hungary|DIRECT (D2_C)|EU|
-|Hungary|B2B Test|DIRECT (AFFILIATE)|EU|
 |Hungary|DIGI|AFFILIATE GATEWAY|EU|
 |Hungary|Magyar Telekom Nyrt.|AFFILIATE GATEWAY|EU|
 |Hungary|Telenor MyTV|AFFILIATE GATEWAY|EU|
