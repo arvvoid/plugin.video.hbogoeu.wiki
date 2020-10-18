@@ -23,7 +23,7 @@
 _Please note this list gets updated weekly using an automated script.<br>The list in the add-on during the setup gets pulled in real-time from the API and is accurate and always up to date._
 
 <!--- BEGIN GENERATED --->
-Last update: 2020-10-11
+Last update: 2020-10-18
 
 |COUNTRY|OPERATOR|LOGIN TYPE|API
 |-------|--------|----------|---|
@@ -34,14 +34,14 @@ Last update: 2020-10-11
 |Bosnia and Herzegovina|Telemach|AFFILIATE GATEWAY|EU|
 |Bosnia and Herzegovina|Telrad Net|AFFILIATE GATEWAY|EU|
 |Bulgaria|HBO Bulgaria|DIRECT (D2_C)|EU|
+|Bulgaria|Silistra TV - Силистра ТВ|DIRECT (AFFILIATE)|EU|
+|Bulgaria|NetWorx|DIRECT (AFFILIATE)|EU|
 |Bulgaria|Telekabel|DIRECT (AFFILIATE)|EU|
+|Bulgaria|NetSurf|DIRECT (AFFILIATE)|EU|
 |Bulgaria|NET1|DIRECT (AFFILIATE)|EU|
+|Bulgaria|M SAT CABLE EAD|DIRECT (AFFILIATE)|EU|
 |Bulgaria|A1|AFFILIATE GATEWAY|EU|
 |Bulgaria|HBO GO Vip/Club Bulgaria|AFFILIATE GATEWAY|EU|
-|Bulgaria|M SAT CABLE EAD|AFFILIATE GATEWAY|EU|
-|Bulgaria|NetSurf|AFFILIATE GATEWAY|EU|
-|Bulgaria|NetWorx|AFFILIATE GATEWAY|EU|
-|Bulgaria|Silistra TV - Силистра ТВ|AFFILIATE GATEWAY|EU|
 |Bulgaria|Telenor|AFFILIATE GATEWAY|EU|
 |Bulgaria|Vivacom|AFFILIATE GATEWAY|EU|
 |Croatia|HBO Croatia|DIRECT (D2_C)|EU|
@@ -76,7 +76,6 @@ Last update: 2020-10-11
 |Czech Republic|HD Kabel|AFFILIATE GATEWAY|EU|
 |Czech Republic|Kuki|AFFILIATE GATEWAY|EU|
 |Czech Republic|MARTICO|AFFILIATE GATEWAY|EU|
-|Czech Republic|Nej.cz|AFFILIATE GATEWAY|EU|
 |Czech Republic|NETBOX|AFFILIATE GATEWAY|EU|
 |Czech Republic|Satro|AFFILIATE GATEWAY|EU|
 |Czech Republic|SATT|AFFILIATE GATEWAY|EU|
@@ -199,7 +198,6 @@ Last update: 2020-10-11
 |Slovakia|HD Kabel|AFFILIATE GATEWAY|EU|
 |Slovakia|Kuki|AFFILIATE GATEWAY|EU|
 |Slovakia|MARTICO|AFFILIATE GATEWAY|EU|
-|Slovakia|Nej.cz|AFFILIATE GATEWAY|EU|
 |Slovakia|NETBOX|AFFILIATE GATEWAY|EU|
 |Slovakia|Satro|AFFILIATE GATEWAY|EU|
 |Slovakia|SATT|AFFILIATE GATEWAY|EU|
