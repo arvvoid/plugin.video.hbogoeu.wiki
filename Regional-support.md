@@ -23,7 +23,7 @@
 _Please note this list gets updated weekly using an automated script.<br>The list in the add-on during the setup gets pulled in real-time from the API and is accurate and always up to date._
 
 <!--- BEGIN GENERATED --->
-Last update: 2020-10-18
+Last update: 2020-10-25
 
 |COUNTRY|OPERATOR|LOGIN TYPE|API
 |-------|--------|----------|---|
@@ -45,12 +45,12 @@ Last update: 2020-10-18
 |Bulgaria|Telenor|AFFILIATE GATEWAY|EU|
 |Bulgaria|Vivacom|AFFILIATE GATEWAY|EU|
 |Croatia|HBO Croatia|DIRECT (D2_C)|EU|
-|Croatia|A1|AFFILIATE GATEWAY|EU|
+|Croatia|A1|DIRECT (AFFILIATE)|EU|
+|Croatia|EVOtv|DIRECT (AFFILIATE)|EU|
+|Croatia|Iskon Internet d.d.|DIRECT (AFFILIATE)|EU|
 |Croatia|bonbon|AFFILIATE GATEWAY|EU|
-|Croatia|EVOtv|AFFILIATE GATEWAY|EU|
 |Croatia|HBO GO Vip/Club Croatia|AFFILIATE GATEWAY|EU|
 |Croatia|Hrvatski Telekom d.d.|AFFILIATE GATEWAY|EU|
-|Croatia|Iskon Internet d.d.|AFFILIATE GATEWAY|EU|
 |Croatia|Optima Telekom d.d.|AFFILIATE GATEWAY|EU|
 |Croatia|Simpa|AFFILIATE GATEWAY|EU|
 |Czech Republic|HBO Czech Republic|DIRECT (D2_C)|EU|
@@ -127,6 +127,7 @@ Last update: 2020-10-18
 |Polonia|Orange Flex|DIRECT (AFFILIATE)|EU|
 |Polonia|IPLA|DIRECT (AFFILIATE)|EU|
 |Polonia|Cyfrowy Polsat (Od 15.09.2020)|DIRECT (AFFILIATE)|EU|
+|Polonia|Test PL 1|DIRECT (AFFILIATE)|EU|
 |Polonia|Cyfrowy Polsat|AFFILIATE OAuth External (Redirect)|EU|
 |Polonia|Canal+ Platforma|AFFILIATE GATEWAY|EU|
 |Polonia|Plus|AFFILIATE GATEWAY|EU|
@@ -210,8 +211,8 @@ Last update: 2020-10-18
 |Slovakia|HBO Development Czech|AFFILIATE GATEWAY|EU|
 |Slovakia|HBO GO VIP/Club Slovakia|AFFILIATE GATEWAY|EU|
 |Slovenija|HBO Slovenia|DIRECT (D2_C)|EU|
+|Slovenija|Ario d.o.o.|DIRECT (AFFILIATE)|EU|
 |Slovenija|A1 Slovenija|AFFILIATE GATEWAY|EU|
-|Slovenija|Ario d.o.o.|AFFILIATE GATEWAY|EU|
 |Slovenija|HBO GO Vip/Club Slovenia|AFFILIATE GATEWAY|EU|
 |Slovenija|KRS CATV Selnica-Ruše|AFFILIATE GATEWAY|EU|
 |Slovenija|T-2 d.o.o.|AFFILIATE GATEWAY|EU|
