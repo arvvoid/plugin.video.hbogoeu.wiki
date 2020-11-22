@@ -23,7 +23,7 @@
 _Please note this list gets updated weekly using an automated script.<br>The list in the add-on during the setup gets pulled in real-time from the API and is accurate and always up to date._
 
 <!--- BEGIN GENERATED --->
-Last update: 2020-11-15
+Last update: 2020-11-22
 
 |COUNTRY|OPERATOR|LOGIN TYPE|API
 |-------|--------|----------|---|
@@ -46,14 +46,14 @@ Last update: 2020-11-15
 |Bulgaria|Telenor|AFFILIATE GATEWAY|EU|
 |Bulgaria|Vivacom|AFFILIATE GATEWAY|EU|
 |Croatia|HBO Croatia|DIRECT (D2_C)|EU|
+|Croatia|bonbon|DIRECT (AFFILIATE)|EU|
+|Croatia|Hrvatski Telekom d.d.|DIRECT (AFFILIATE)|EU|
+|Croatia|Simpa|DIRECT (AFFILIATE)|EU|
 |Croatia|A1|DIRECT (AFFILIATE)|EU|
 |Croatia|EVOtv|DIRECT (AFFILIATE)|EU|
 |Croatia|Iskon Internet d.d.|DIRECT (AFFILIATE)|EU|
 |Croatia|Optima Telekom d.d.|DIRECT (AFFILIATE)|EU|
-|Croatia|bonbon|AFFILIATE GATEWAY|EU|
 |Croatia|HBO GO Vip/Club Croatia|AFFILIATE GATEWAY|EU|
-|Croatia|Hrvatski Telekom d.d.|AFFILIATE GATEWAY|EU|
-|Croatia|Simpa|AFFILIATE GATEWAY|EU|
 |Czech Republic|HBO Czech Republic|DIRECT (D2_C)|EU|
 |Czech Republic|Vodafone Česká republika|DIRECT (AFFILIATE)|EU|
 |Czech Republic|Skylink CZ|DIRECT (AFFILIATE)|EU|
@@ -82,26 +82,26 @@ Last update: 2020-11-15
 |Denmark|HBO Subscription Denmark|DIRECT|NORDIC/SPAIN|
 |Finland|HBO Subscription Finland|DIRECT|NORDIC/SPAIN|
 |Hungary|HBO Hungary|DIRECT (D2_C)|EU|
+|Hungary|Micro-Wave kft.|DIRECT (AFFILIATE)|EU|
+|Hungary|Celldömölki Kábeltelevízió Kft.|DIRECT (AFFILIATE)|EU|
+|Hungary|JuPiNet|DIRECT (AFFILIATE)|EU|
+|Hungary|Kabelszat 2002|DIRECT (AFFILIATE)|EU|
+|Hungary|PARISAT|DIRECT (AFFILIATE)|EU|
+|Hungary|Klapka Lakásszövetkezet|DIRECT (AFFILIATE)|EU|
+|Hungary|HIR-SAT 2000 Kft.|DIRECT (AFFILIATE)|EU|
+|Hungary|Vidanet Zrt.|DIRECT (AFFILIATE)|EU|
+|Hungary|Lát-Sat Kft.|DIRECT (AFFILIATE)|EU|
+|Hungary|Eurocable – Hello Digital|DIRECT (AFFILIATE)|EU|
+|Hungary|Flip|DIRECT (AFFILIATE)|EU|
+|Hungary|INVITEL|DIRECT (AFFILIATE)|EU|
+|Hungary|Vác Városi Kábeltelevízió Kft.|DIRECT (AFFILIATE)|EU|
 |Hungary|UPC Direct|DIRECT (AFFILIATE)|EU|
 |Hungary|Vodafone Magyarország Zrt.|DIRECT (AFFILIATE)|EU|
 |Hungary|DIGI|AFFILIATE GATEWAY|EU|
 |Hungary|Magyar Telekom Nyrt.|AFFILIATE GATEWAY|EU|
 |Hungary|Telenor MyTV|AFFILIATE GATEWAY|EU|
-|Hungary|INVITEL|AFFILIATE GATEWAY|EU|
-|Hungary|Celldömölki Kábeltelevízió Kft.|AFFILIATE GATEWAY|EU|
-|Hungary|Eurocable – Hello Digital|AFFILIATE GATEWAY|EU|
-|Hungary|Flip|AFFILIATE GATEWAY|EU|
-|Hungary|HIR-SAT 2000 Kft.|AFFILIATE GATEWAY|EU|
-|Hungary|JuPiNet|AFFILIATE GATEWAY|EU|
-|Hungary|Kabelszat 2002|AFFILIATE GATEWAY|EU|
-|Hungary|Klapka Lakásszövetkezet|AFFILIATE GATEWAY|EU|
-|Hungary|Lát-Sat Kft.|AFFILIATE GATEWAY|EU|
-|Hungary|Micro-Wave kft.|AFFILIATE GATEWAY|EU|
-|Hungary|PARISAT|AFFILIATE GATEWAY|EU|
 |Hungary|PR-TELECOM|AFFILIATE GATEWAY|EU|
 |Hungary|TARR Kft|AFFILIATE GATEWAY|EU|
-|Hungary|Vác Városi Kábeltelevízió Kft.|AFFILIATE GATEWAY|EU|
-|Hungary|Vidanet Zrt.|AFFILIATE GATEWAY|EU|
 |Hungary|HBO Development Hungary|AFFILIATE GATEWAY|EU|
 |Hungary|HBO GO Vip/Club Hungary|AFFILIATE GATEWAY|EU|
 |Macedonia|HBO Macedonia|DIRECT (D2_C)|EU|
