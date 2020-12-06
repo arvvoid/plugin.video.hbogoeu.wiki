@@ -23,25 +23,25 @@
 _Please note this list gets updated weekly using an automated script.<br>The list in the add-on during the setup gets pulled in real-time from the API and is accurate and always up to date._
 
 <!--- BEGIN GENERATED --->
-Last update: 2020-11-29
+Last update: 2020-12-06
 
 |COUNTRY|OPERATOR|LOGIN TYPE|API
 |-------|--------|----------|---|
 |Bosnia and Herzegovina|HBO Bosnia and Herzegovina|DIRECT (D2_C)|EU|
 |Bosnia and Herzegovina|BH Telecom|DIRECT (AFFILIATE)|EU|
 |Bosnia and Herzegovina|Test BH 2|DIRECT (AFFILIATE)|EU|
+|Bosnia and Herzegovina|Telemach|DIRECT (AFFILIATE)|EU|
 |Bosnia and Herzegovina|Telrad Net|DIRECT (AFFILIATE)|EU|
 |Bosnia and Herzegovina|HBO Development Bosnia|AFFILIATE GATEWAY|EU|
 |Bosnia and Herzegovina|HBO GO VIP/Club Bosnia|AFFILIATE GATEWAY|EU|
-|Bosnia and Herzegovina|Telemach|AFFILIATE GATEWAY|EU|
 |Bulgaria|HBO Bulgaria|DIRECT (D2_C)|EU|
+|Bulgaria|A1 Bulgaria|DIRECT (AFFILIATE)|EU|
 |Bulgaria|Silistra TV - Силистра ТВ|DIRECT (AFFILIATE)|EU|
 |Bulgaria|NetWorx|DIRECT (AFFILIATE)|EU|
 |Bulgaria|Telekabel|DIRECT (AFFILIATE)|EU|
 |Bulgaria|NetSurf|DIRECT (AFFILIATE)|EU|
 |Bulgaria|NET1|DIRECT (AFFILIATE)|EU|
 |Bulgaria|M SAT CABLE EAD|DIRECT (AFFILIATE)|EU|
-|Bulgaria|A1|AFFILIATE GATEWAY|EU|
 |Bulgaria|HBO GO Vip/Club Bulgaria|AFFILIATE GATEWAY|EU|
 |Bulgaria|Telenor|AFFILIATE GATEWAY|EU|
 |Bulgaria|Vivacom|AFFILIATE GATEWAY|EU|
@@ -60,6 +60,7 @@ Last update: 2020-11-29
 |Czech Republic|UPC TV|DIRECT (AFFILIATE)|EU|
 |Czech Republic|Test CZ 1|DIRECT (AFFILIATE)|EU|
 |Czech Republic|O2 CZ|DIRECT (AFFILIATE)|EU|
+|Czech Republic|T-Mobile Czech Republic a.s.|DIRECT (AFFILIATE)|EU|
 |Czech Republic|Telly s. r. o.|DIRECT (AFFILIATE)|EU|
 |Czech Republic|Kuki|DIRECT (AFFILIATE)|EU|
 |Czech Republic|sledovanitv.cz s.r.o.|DIRECT (AFFILIATE)|EU|
@@ -72,8 +73,6 @@ Last update: 2020-11-29
 |Czech Republic|FixPro|DIRECT (AFFILIATE)|EU|
 |Czech Republic|SELFNET|DIRECT (AFFILIATE)|EU|
 |Czech Republic|freeSAT Ceská republika|DIRECT (AFFILIATE)|EU|
-|Czech Republic|Slovak Telekom|AFFILIATE GATEWAY|EU|
-|Czech Republic|T-Mobile Czech Republic a.s.|AFFILIATE GATEWAY|EU|
 |Czech Republic|DIGI SLOVAKIA s.r.o.|AFFILIATE GATEWAY|EU|
 |Czech Republic|NETBOX|AFFILIATE GATEWAY|EU|
 |Czech Republic|HBO GO Vip/Club Czech Republic|AFFILIATE GATEWAY|EU|
@@ -84,24 +83,24 @@ Last update: 2020-11-29
 |Hungary|HBO Hungary|DIRECT (D2_C)|EU|
 |Hungary|Micro-Wave kft.|DIRECT (AFFILIATE)|EU|
 |Hungary|Celldömölki Kábeltelevízió Kft.|DIRECT (AFFILIATE)|EU|
+|Hungary|PR-TELECOM|DIRECT (AFFILIATE)|EU|
 |Hungary|JuPiNet|DIRECT (AFFILIATE)|EU|
 |Hungary|Kabelszat 2002|DIRECT (AFFILIATE)|EU|
 |Hungary|PARISAT|DIRECT (AFFILIATE)|EU|
 |Hungary|Klapka Lakásszövetkezet|DIRECT (AFFILIATE)|EU|
 |Hungary|HIR-SAT 2000 Kft.|DIRECT (AFFILIATE)|EU|
 |Hungary|Vidanet Zrt.|DIRECT (AFFILIATE)|EU|
+|Hungary|Telenor MyTV|DIRECT (AFFILIATE)|EU|
 |Hungary|Lát-Sat Kft.|DIRECT (AFFILIATE)|EU|
+|Hungary|DIGI Magyarország|DIRECT (AFFILIATE)|EU|
 |Hungary|Eurocable – Hello Digital|DIRECT (AFFILIATE)|EU|
+|Hungary|TARR Kft|DIRECT (AFFILIATE)|EU|
 |Hungary|Flip|DIRECT (AFFILIATE)|EU|
 |Hungary|INVITEL|DIRECT (AFFILIATE)|EU|
 |Hungary|Vác Városi Kábeltelevízió Kft.|DIRECT (AFFILIATE)|EU|
+|Hungary|Magyar Telekom Nyrt.|DIRECT (AFFILIATE)|EU|
 |Hungary|UPC Direct|DIRECT (AFFILIATE)|EU|
 |Hungary|Vodafone Magyarország Zrt.|DIRECT (AFFILIATE)|EU|
-|Hungary|DIGI|AFFILIATE GATEWAY|EU|
-|Hungary|Magyar Telekom Nyrt.|AFFILIATE GATEWAY|EU|
-|Hungary|Telenor MyTV|AFFILIATE GATEWAY|EU|
-|Hungary|PR-TELECOM|AFFILIATE GATEWAY|EU|
-|Hungary|TARR Kft|AFFILIATE GATEWAY|EU|
 |Hungary|HBO Development Hungary|AFFILIATE GATEWAY|EU|
 |Hungary|HBO GO Vip/Club Hungary|AFFILIATE GATEWAY|EU|
 |Macedonia|HBO Macedonia|DIRECT (D2_C)|EU|
@@ -126,6 +125,7 @@ Last update: 2020-11-29
 |Polonia|ELSAT|DIRECT (AFFILIATE)|EU|
 |Polonia|INEA|DIRECT (AFFILIATE)|EU|
 |Polonia|SatFilm|DIRECT (AFFILIATE)|EU|
+|Polonia|Vectra|DIRECT (AFFILIATE)|EU|
 |Polonia|Multimedia Polska|DIRECT (AFFILIATE)|EU|
 |Polonia|PLAY|DIRECT (AFFILIATE)|EU|
 |Polonia|TOYA|DIRECT (AFFILIATE)|EU|
@@ -136,7 +136,6 @@ Last update: 2020-11-29
 |Polonia|UPC Polska|DIRECT (AFFILIATE)|EU|
 |Polonia|Cyfrowy Polsat|AFFILIATE OAuth External (Redirect)|EU|
 |Polonia|Canal+ Platforma|AFFILIATE GATEWAY|EU|
-|Polonia|Vectra|AFFILIATE GATEWAY|EU|
 |Polonia|Netia|AFFILIATE GATEWAY|EU|
 |Polonia|Orange Telewizja|AFFILIATE GATEWAY|EU|
 |Polonia|Asta-Net|AFFILIATE GATEWAY|EU|
@@ -171,19 +170,17 @@ Last update: 2020-11-29
 |Serbia|HBO GO Vip/Club Serbia|AFFILIATE GATEWAY|EU|
 |Slovakia|HBO Slovakia|DIRECT (D2_C)|EU|
 |Slovakia|Skylink SK|DIRECT (AFFILIATE)|EU|
-|Slovakia|Test SK 1|DIRECT (AFFILIATE)|EU|
 |Slovakia|SWAN, a. s.|DIRECT (AFFILIATE)|EU|
 |Slovakia|Orange Slovensko, a.s.|DIRECT (AFFILIATE)|EU|
 |Slovakia|Satro|DIRECT (AFFILIATE)|EU|
 |Slovakia|MARTICO|DIRECT (AFFILIATE)|EU|
 |Slovakia|Slovanet a.s.|DIRECT (AFFILIATE)|EU|
 |Slovakia|flexiTV|DIRECT (AFFILIATE)|EU|
+|Slovakia|Slovak Telekom|DIRECT (AFFILIATE)|EU|
 |Slovakia|O2 Slovensko|DIRECT (AFFILIATE)|EU|
 |Slovakia|Antik Telecom|DIRECT (AFFILIATE)|EU|
 |Slovakia|freeSAT Slovensko|DIRECT (AFFILIATE)|EU|
 |Slovakia|UPC BROADBAND SLOVAKIA|DIRECT (AFFILIATE)|EU|
-|Slovakia|Slovak Telekom|AFFILIATE GATEWAY|EU|
-|Slovakia|T-Mobile Czech Republic a.s.|AFFILIATE GATEWAY|EU|
 |Slovakia|DIGI SLOVAKIA s.r.o.|AFFILIATE GATEWAY|EU|
 |Slovakia|NETBOX|AFFILIATE GATEWAY|EU|
 |Slovakia|HBO GO Vip/Club Czech Republic|AFFILIATE GATEWAY|EU|
