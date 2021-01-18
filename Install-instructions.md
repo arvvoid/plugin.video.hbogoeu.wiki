@@ -17,3 +17,8 @@ If you get a message box that libnss3 or libnspr4 are missing on your system
 sudo apt update
 sudo apt install libnss3 libnspr4
 ```
+On some system inputstrea.adaptive has to be installed manually
+```
+sudo apt update
+sudo apt install kodi-inputstream-adaptive
+```
