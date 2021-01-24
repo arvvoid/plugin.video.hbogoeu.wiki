@@ -23,7 +23,7 @@
 _Please note this list gets updated weekly using an automated script.<br>The list in the add-on during the setup gets pulled in real-time from the API and is accurate and always up to date._
 
 <!--- BEGIN GENERATED --->
-Last update: 2021-01-17
+Last update: 2021-01-24
 
 |COUNTRY|OPERATOR|LOGIN TYPE|API
 |-------|--------|----------|---|
@@ -113,6 +113,7 @@ Last update: 2021-01-17
 |Polonia|IPLA|DIRECT (AFFILIATE)|EU|
 |Polonia|Cyfrowy Polsat (Od 15.09.2020)|DIRECT (AFFILIATE)|EU|
 |Polonia|Test PL 1|DIRECT (AFFILIATE)|EU|
+|Polonia|Test PL 2|DIRECT (AFFILIATE)|EU|
 |Polonia|PROMAX|DIRECT (AFFILIATE)|EU|
 |Polonia|Plus|DIRECT (AFFILIATE)|EU|
 |Polonia|TK Chopin|DIRECT (AFFILIATE)|EU|
@@ -132,7 +133,6 @@ Last update: 2021-01-17
 |Polonia|HBO GO Vip/Club Poland|DIRECT (AFFILIATE)|EU|
 |Polonia|Canal+ Platforma|AFFILIATE GATEWAY|EU|
 |Polonia|Netia|AFFILIATE GATEWAY|EU|
-|Polonia|Orange Telewizja|AFFILIATE GATEWAY|EU|
 |Polonia|Dialog|AFFILIATE GATEWAY|EU|
 |Polonia|Internetia|AFFILIATE GATEWAY|EU|
 |Polonia|Petrotel|AFFILIATE GATEWAY|EU|
