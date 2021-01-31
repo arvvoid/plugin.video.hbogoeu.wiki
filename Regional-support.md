@@ -23,7 +23,7 @@
 _Please note this list gets updated weekly using an automated script.<br>The list in the add-on during the setup gets pulled in real-time from the API and is accurate and always up to date._
 
 <!--- BEGIN GENERATED --->
-Last update: 2021-01-24
+Last update: 2021-01-31
 
 |COUNTRY|OPERATOR|LOGIN TYPE|API
 |-------|--------|----------|---|
@@ -34,6 +34,7 @@ Last update: 2021-01-24
 |Bosnia and Herzegovina|Telrad Net|DIRECT (AFFILIATE)|EU|
 |Bosnia and Herzegovina|HBO GO VIP/Club Bosnia|DIRECT (AFFILIATE)|EU|
 |Bulgaria|HBO Bulgaria|DIRECT (D2_C)|EU|
+|Bulgaria|Test BG 1|DIRECT (AFFILIATE)|EU|
 |Bulgaria|A1 Bulgaria|DIRECT (AFFILIATE)|EU|
 |Bulgaria|Silistra TV - Силистра ТВ|DIRECT (AFFILIATE)|EU|
 |Bulgaria|NetWorx|DIRECT (AFFILIATE)|EU|
@@ -176,6 +177,7 @@ Last update: 2021-01-24
 |Slovakia|freeSAT Slovensko|DIRECT (AFFILIATE)|EU|
 |Slovakia|UPC BROADBAND SLOVAKIA|DIRECT (AFFILIATE)|EU|
 |Slovakia|HBO GO VIP/Club Slovakia|DIRECT (AFFILIATE)|EU|
+|Slovakia|Test SK 1|DIRECT (AFFILIATE)|EU|
 |Slovenija|HBO Slovenia|DIRECT (D2_C)|EU|
 |Slovenija|Telemach Slovenia|DIRECT (AFFILIATE)|EU|
 |Slovenija|Ario d.o.o.|DIRECT (AFFILIATE)|EU|
