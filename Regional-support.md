@@ -23,7 +23,7 @@
 _Please note this list gets updated weekly using an automated script.<br>The list in the add-on during the setup gets pulled in real-time from the API and is accurate and always up to date._
 
 <!--- BEGIN GENERATED --->
-Last update: 2021-01-31
+Last update: 2021-02-07
 
 |COUNTRY|OPERATOR|LOGIN TYPE|API
 |-------|--------|----------|---|
@@ -34,17 +34,16 @@ Last update: 2021-01-31
 |Bosnia and Herzegovina|Telrad Net|DIRECT (AFFILIATE)|EU|
 |Bosnia and Herzegovina|HBO GO VIP/Club Bosnia|DIRECT (AFFILIATE)|EU|
 |Bulgaria|HBO Bulgaria|DIRECT (D2_C)|EU|
-|Bulgaria|Test BG 1|DIRECT (AFFILIATE)|EU|
+|Bulgaria|Telenor|DIRECT (AFFILIATE)|EU|
 |Bulgaria|A1 Bulgaria|DIRECT (AFFILIATE)|EU|
 |Bulgaria|Silistra TV - Силистра ТВ|DIRECT (AFFILIATE)|EU|
 |Bulgaria|NetWorx|DIRECT (AFFILIATE)|EU|
 |Bulgaria|Telekabel|DIRECT (AFFILIATE)|EU|
+|Bulgaria|Vivacom|DIRECT (AFFILIATE)|EU|
 |Bulgaria|NetSurf|DIRECT (AFFILIATE)|EU|
 |Bulgaria|NET1|DIRECT (AFFILIATE)|EU|
 |Bulgaria|M SAT CABLE EAD|DIRECT (AFFILIATE)|EU|
 |Bulgaria|HBO GO Vip/Club Bulgaria|DIRECT (AFFILIATE)|EU|
-|Bulgaria|Telenor|AFFILIATE GATEWAY|EU|
-|Bulgaria|Vivacom|AFFILIATE GATEWAY|EU|
 |Croatia|HBO Croatia|DIRECT (D2_C)|EU|
 |Croatia|bonbon|DIRECT (AFFILIATE)|EU|
 |Croatia|Hrvatski Telekom d.d.|DIRECT (AFFILIATE)|EU|
@@ -178,6 +177,7 @@ Last update: 2021-01-31
 |Slovakia|UPC BROADBAND SLOVAKIA|DIRECT (AFFILIATE)|EU|
 |Slovakia|HBO GO VIP/Club Slovakia|DIRECT (AFFILIATE)|EU|
 |Slovakia|Test SK 1|DIRECT (AFFILIATE)|EU|
+|Slovakia|Test SK 2|DIRECT (AFFILIATE)|EU|
 |Slovenija|HBO Slovenia|DIRECT (D2_C)|EU|
 |Slovenija|Telemach Slovenia|DIRECT (AFFILIATE)|EU|
 |Slovenija|Ario d.o.o.|DIRECT (AFFILIATE)|EU|
