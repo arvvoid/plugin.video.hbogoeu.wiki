@@ -23,7 +23,7 @@
 _Please note this list gets updated weekly using an automated script.<br>The list in the add-on during the setup gets pulled in real-time from the API and is accurate and always up to date._
 
 <!--- BEGIN GENERATED --->
-Last update: 2021-02-07
+Last update: 2021-02-14
 
 |COUNTRY|OPERATOR|LOGIN TYPE|API
 |-------|--------|----------|---|
@@ -126,12 +126,12 @@ Last update: 2021-02-07
 |Polonia|PLAY|DIRECT (AFFILIATE)|EU|
 |Polonia|TOYA|DIRECT (AFFILIATE)|EU|
 |Polonia|STANSAT|DIRECT (AFFILIATE)|EU|
+|Polonia|Canal+ Platforma|DIRECT (AFFILIATE)|EU|
 |Polonia|Player+|DIRECT (AFFILIATE)|EU|
 |Polonia|JAMBOX|DIRECT (AFFILIATE)|EU|
 |Polonia|Eltronik|DIRECT (AFFILIATE)|EU|
 |Polonia|UPC Polska|DIRECT (AFFILIATE)|EU|
 |Polonia|HBO GO Vip/Club Poland|DIRECT (AFFILIATE)|EU|
-|Polonia|Canal+ Platforma|AFFILIATE GATEWAY|EU|
 |Polonia|Netia|AFFILIATE GATEWAY|EU|
 |Polonia|Dialog|AFFILIATE GATEWAY|EU|
 |Polonia|Internetia|AFFILIATE GATEWAY|EU|
