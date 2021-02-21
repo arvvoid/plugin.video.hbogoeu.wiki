@@ -23,7 +23,7 @@
 _Please note this list gets updated weekly using an automated script.<br>The list in the add-on during the setup gets pulled in real-time from the API and is accurate and always up to date._
 
 <!--- BEGIN GENERATED --->
-Last update: 2021-02-14
+Last update: 2021-02-21
 
 |COUNTRY|OPERATOR|LOGIN TYPE|API
 |-------|--------|----------|---|
@@ -150,7 +150,6 @@ Last update: 2021-02-14
 |Romania|INES|DIRECT (AFFILIATE)|EU|
 |Romania|Vodafone|DIRECT (AFFILIATE)|EU|
 |Romania|Orange Romania|DIRECT (AFFILIATE)|EU|
-|Romania|AKTA|DIRECT (AFFILIATE)|EU|
 |Romania|TV SAT 2002|DIRECT (AFFILIATE)|EU|
 |Romania|HBO GO Vip/Club Romania|DIRECT (AFFILIATE)|EU|
 |Serbia|HBO Serbia|DIRECT (D2_C)|EU|
@@ -177,7 +176,7 @@ Last update: 2021-02-14
 |Slovakia|UPC BROADBAND SLOVAKIA|DIRECT (AFFILIATE)|EU|
 |Slovakia|HBO GO VIP/Club Slovakia|DIRECT (AFFILIATE)|EU|
 |Slovakia|Test SK 1|DIRECT (AFFILIATE)|EU|
-|Slovakia|Test SK 2|DIRECT (AFFILIATE)|EU|
+|Slovakia|Lepšia.TV|DIRECT (AFFILIATE)|EU|
 |Slovenija|HBO Slovenia|DIRECT (D2_C)|EU|
 |Slovenija|Telemach Slovenia|DIRECT (AFFILIATE)|EU|
 |Slovenija|Ario d.o.o.|DIRECT (AFFILIATE)|EU|
