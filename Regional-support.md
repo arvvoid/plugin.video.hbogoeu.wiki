@@ -23,7 +23,7 @@
 _Please note this list gets updated weekly using an automated script.<br>The list in the add-on during the setup gets pulled in real-time from the API and is accurate and always up to date._
 
 <!--- BEGIN GENERATED --->
-Last update: 2021-02-28
+Last update: 2021-03-07
 
 |COUNTRY|OPERATOR|LOGIN TYPE|API
 |-------|--------|----------|---|
