@@ -23,7 +23,7 @@
 _Please note this list gets updated weekly using an automated script.<br>The list in the add-on during the setup gets pulled in real-time from the API and is accurate and always up to date._
 
 <!--- BEGIN GENERATED --->
-Last update: 2021-03-14
+Last update: 2021-03-21
 
 |COUNTRY|OPERATOR|LOGIN TYPE|API
 |-------|--------|----------|---|
@@ -45,6 +45,7 @@ Last update: 2021-03-14
 |Bulgaria|NET1|DIRECT (AFFILIATE)|EU|
 |Bulgaria|M SAT CABLE EAD|DIRECT (AFFILIATE)|EU|
 |Bulgaria|HBO GO Vip/Club Bulgaria|DIRECT (AFFILIATE)|EU|
+|Bulgaria|LoadTest BG 1|DIRECT (AFFILIATE)|EU|
 |Croatia|HBO Croatia|DIRECT (D2_C)|EU|
 |Croatia|bonbon|DIRECT (AFFILIATE)|EU|
 |Croatia|Hrvatski Telekom d.d.|DIRECT (AFFILIATE)|EU|
@@ -74,6 +75,7 @@ Last update: 2021-03-14
 |Czech Republic|SELFNET|DIRECT (AFFILIATE)|EU|
 |Czech Republic|freeSAT Ceská republika|DIRECT (AFFILIATE)|EU|
 |Czech Republic|HBO GO Vip/Club Czech Republic|DIRECT (AFFILIATE)|EU|
+|Czech Republic|LoadTest CZ 1|DIRECT (AFFILIATE)|EU|
 |Denmark|HBO Subscription Denmark|DIRECT|NORDIC/SPAIN|
 |Finland|HBO Subscription Finland|DIRECT|NORDIC/SPAIN|
 |Hungary|HBO Hungary|DIRECT (D2_C)|EU|
@@ -99,6 +101,8 @@ Last update: 2021-03-14
 |Hungary|UPC Direct|DIRECT (AFFILIATE)|EU|
 |Hungary|Vodafone Magyarország Zrt.|DIRECT (AFFILIATE)|EU|
 |Hungary|HBO GO Vip/Club Hungary|DIRECT (AFFILIATE)|EU|
+|Hungary|LoadTest HU 1|DIRECT (AFFILIATE)|EU|
+|Hungary|Test HU 3|DIRECT (AFFILIATE)|EU|
 |Macedonia|HBO Macedonia|DIRECT (D2_C)|EU|
 |Macedonia|А1 Македонија|DIRECT (AFFILIATE)|EU|
 |Macedonia|Македонски Телеком|DIRECT (AFFILIATE)|EU|
@@ -134,6 +138,7 @@ Last update: 2021-03-14
 |Polonia|Eltronik|DIRECT (AFFILIATE)|EU|
 |Polonia|UPC Polska|DIRECT (AFFILIATE)|EU|
 |Polonia|HBO GO Vip/Club Poland|DIRECT (AFFILIATE)|EU|
+|Polonia|LoadTest PL 1|DIRECT (AFFILIATE)|EU|
 |Polonia|Netia|AFFILIATE GATEWAY|EU|
 |Polonia|Dialog|AFFILIATE GATEWAY|EU|
 |Polonia|Internetia|AFFILIATE GATEWAY|EU|
@@ -141,6 +146,7 @@ Last update: 2021-03-14
 |Portugal|HBO Portugal|DIRECT (D2_C)|EU|
 |Portugal|Vodafone TV|DIRECT (AFFILIATE)|EU|
 |Portugal|Vodafone Móvel|DIRECT (AFFILIATE)|EU|
+|Portugal|LoadTest PT 1|DIRECT (AFFILIATE)|EU|
 |Romania|HBO Romania|DIRECT (D2_C)|EU|
 |Romania|Telekom Romania|DIRECT (AFFILIATE)|EU|
 |Romania|Vodafone – servicii fixe si TV|DIRECT (AFFILIATE)|EU|
@@ -154,6 +160,7 @@ Last update: 2021-03-14
 |Romania|Orange Romania|DIRECT (AFFILIATE)|EU|
 |Romania|TV SAT 2002|DIRECT (AFFILIATE)|EU|
 |Romania|HBO GO Vip/Club Romania|DIRECT (AFFILIATE)|EU|
+|Romania|LoadTest RO 1|DIRECT (AFFILIATE)|EU|
 |Serbia|HBO Serbia|DIRECT (D2_C)|EU|
 |Serbia|Orion Telekom|DIRECT (AFFILIATE)|EU|
 |Serbia|Supernova|DIRECT (AFFILIATE)|EU|
@@ -187,6 +194,7 @@ Last update: 2021-03-14
 |Slovenija|Telekom Slovenije|DIRECT (AFFILIATE)|EU|
 |Slovenija|KRS CATV Selnica-Ruše|DIRECT (AFFILIATE)|EU|
 |Slovenija|HBO GO Vip/Club Slovenia|DIRECT (AFFILIATE)|EU|
+|Slovenija|LoadTest SI 1|DIRECT (AFFILIATE)|EU|
 |Spain|HBO Subscription Spain|DIRECT|NORDIC/SPAIN|
 |Sweden|HBO Subscription Sweden|DIRECT|NORDIC/SPAIN|
 
