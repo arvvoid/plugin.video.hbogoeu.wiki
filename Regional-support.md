@@ -23,7 +23,7 @@
 _Please note this list gets updated weekly using an automated script.<br>The list in the add-on during the setup gets pulled in real-time from the API and is accurate and always up to date._
 
 <!--- BEGIN GENERATED --->
-Last update: 2021-03-28
+Last update: 2021-04-04
 
 |COUNTRY|OPERATOR|LOGIN TYPE|API
 |-------|--------|----------|---|
@@ -115,6 +115,7 @@ Last update: 2021-03-28
 |Polonia|Orange|DIRECT (AFFILIATE)|EU|
 |Polonia|IPLA|DIRECT (AFFILIATE)|EU|
 |Polonia|Cyfrowy Polsat (Od 15.09.2020)|DIRECT (AFFILIATE)|EU|
+|Polonia|Test PL 3|DIRECT (AFFILIATE)|EU|
 |Polonia|Test PL 1|DIRECT (AFFILIATE)|EU|
 |Polonia|Test PL 2|DIRECT (AFFILIATE)|EU|
 |Polonia|PROMAX|DIRECT (AFFILIATE)|EU|
@@ -129,7 +130,7 @@ Last update: 2021-03-28
 |Polonia|PLAY|DIRECT (AFFILIATE)|EU|
 |Polonia|TOYA|DIRECT (AFFILIATE)|EU|
 |Polonia|STANSAT|DIRECT (AFFILIATE)|EU|
-|Polonia|Canal+ Platforma|DIRECT (AFFILIATE)|EU|
+|Polonia|CANAL+ telewizja satelitarna|DIRECT (AFFILIATE)|EU|
 |Polonia|Player+|DIRECT (AFFILIATE)|EU|
 |Polonia|JAMBOX|DIRECT (AFFILIATE)|EU|
 |Polonia|Eltronik|DIRECT (AFFILIATE)|EU|
