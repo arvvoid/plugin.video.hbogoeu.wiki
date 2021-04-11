@@ -23,7 +23,7 @@
 _Please note this list gets updated weekly using an automated script.<br>The list in the add-on during the setup gets pulled in real-time from the API and is accurate and always up to date._
 
 <!--- BEGIN GENERATED --->
-Last update: 2021-04-04
+Last update: 2021-04-11
 
 |COUNTRY|OPERATOR|LOGIN TYPE|API
 |-------|--------|----------|---|
@@ -96,7 +96,7 @@ Last update: 2021-04-04
 |Hungary|INVITEL|DIRECT (AFFILIATE)|EU|
 |Hungary|Vác Városi Kábeltelevízió Kft.|DIRECT (AFFILIATE)|EU|
 |Hungary|Magyar Telekom Nyrt.|DIRECT (AFFILIATE)|EU|
-|Hungary|UPC Direct|DIRECT (AFFILIATE)|EU|
+|Hungary|Direct One|DIRECT (AFFILIATE)|EU|
 |Hungary|Vodafone Magyarország Zrt.|DIRECT (AFFILIATE)|EU|
 |Hungary|HBO GO Vip/Club Hungary|DIRECT (AFFILIATE)|EU|
 |Hungary|Test HU 3|DIRECT (AFFILIATE)|EU|
