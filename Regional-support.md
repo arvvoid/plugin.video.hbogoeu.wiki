@@ -23,7 +23,7 @@
 _Please note this list gets updated weekly using an automated script.<br>The list in the add-on during the setup gets pulled in real-time from the API and is accurate and always up to date._
 
 <!--- BEGIN GENERATED --->
-Last update: 2021-04-25
+Last update: 2021-05-02
 
 |COUNTRY|OPERATOR|LOGIN TYPE|API
 |-------|--------|----------|---|
@@ -122,12 +122,16 @@ Last update: 2021-04-25
 |Polonia|TK Chopin|DIRECT (AFFILIATE)|EU|
 |Polonia|ELSAT|DIRECT (AFFILIATE)|EU|
 |Polonia|INEA|DIRECT (AFFILIATE)|EU|
+|Polonia|Internetia|DIRECT (AFFILIATE)|EU|
 |Polonia|Asta-Net|DIRECT (AFFILIATE)|EU|
 |Polonia|SatFilm|DIRECT (AFFILIATE)|EU|
+|Polonia|Petrotel|DIRECT (AFFILIATE)|EU|
 |Polonia|Vectra|DIRECT (AFFILIATE)|EU|
 |Polonia|Multimedia Polska|DIRECT (AFFILIATE)|EU|
 |Polonia|PLAY|DIRECT (AFFILIATE)|EU|
+|Polonia|Dialog|DIRECT (AFFILIATE)|EU|
 |Polonia|TOYA|DIRECT (AFFILIATE)|EU|
+|Polonia|Netia|DIRECT (AFFILIATE)|EU|
 |Polonia|STANSAT|DIRECT (AFFILIATE)|EU|
 |Polonia|CANAL+ telewizja satelitarna|DIRECT (AFFILIATE)|EU|
 |Polonia|Player+|DIRECT (AFFILIATE)|EU|
@@ -135,10 +139,6 @@ Last update: 2021-04-25
 |Polonia|Eltronik|DIRECT (AFFILIATE)|EU|
 |Polonia|UPC Polska|DIRECT (AFFILIATE)|EU|
 |Polonia|HBO GO Vip/Club Poland|DIRECT (AFFILIATE)|EU|
-|Polonia|Netia|AFFILIATE GATEWAY|EU|
-|Polonia|Dialog|AFFILIATE GATEWAY|EU|
-|Polonia|Internetia|AFFILIATE GATEWAY|EU|
-|Polonia|Petrotel|AFFILIATE GATEWAY|EU|
 |Portugal|HBO Portugal|DIRECT (D2_C)|EU|
 |Portugal|Vodafone TV|DIRECT (AFFILIATE)|EU|
 |Portugal|Vodafone Móvel|DIRECT (AFFILIATE)|EU|
