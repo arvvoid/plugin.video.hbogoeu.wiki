@@ -23,7 +23,7 @@
 _Please note this list gets updated weekly using an automated script.<br>The list in the add-on during the setup gets pulled in real-time from the API and is accurate and always up to date._
 
 <!--- BEGIN GENERATED --->
-Last update: 2021-05-02
+Last update: 2021-05-09
 
 |COUNTRY|OPERATOR|LOGIN TYPE|API
 |-------|--------|----------|---|
@@ -74,6 +74,7 @@ Last update: 2021-05-02
 |Czech Republic|SELFNET|DIRECT (AFFILIATE)|EU|
 |Czech Republic|freeSAT Ceská republika|DIRECT (AFFILIATE)|EU|
 |Czech Republic|HBO GO Vip/Club Czech Republic|DIRECT (AFFILIATE)|EU|
+|Czech Republic|TEST CZ 2|DIRECT (AFFILIATE)|EU|
 |Denmark|HBO Subscription Denmark|DIRECT|NORDIC/SPAIN|
 |Finland|HBO Subscription Finland|DIRECT|NORDIC/SPAIN|
 |Hungary|HBO Hungary|DIRECT (D2_C)|EU|
@@ -180,6 +181,7 @@ Last update: 2021-05-02
 |Slovakia|HBO GO VIP/Club Slovakia|DIRECT (AFFILIATE)|EU|
 |Slovakia|KUKI TV|DIRECT (AFFILIATE)|EU|
 |Slovakia|Lepšia.TV|DIRECT (AFFILIATE)|EU|
+|Slovakia|TEST SK 2|DIRECT (AFFILIATE)|EU|
 |Slovenija|HBO Slovenia|DIRECT (D2_C)|EU|
 |Slovenija|Telemach Slovenia|DIRECT (AFFILIATE)|EU|
 |Slovenija|Ario d.o.o.|DIRECT (AFFILIATE)|EU|
