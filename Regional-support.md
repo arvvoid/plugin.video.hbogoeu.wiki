@@ -23,7 +23,7 @@
 _Please note this list gets updated weekly using an automated script.<br>The list in the add-on during the setup gets pulled in real-time from the API and is accurate and always up to date._
 
 <!--- BEGIN GENERATED --->
-Last update: 2021-05-16
+Last update: 2021-05-23
 
 |COUNTRY|OPERATOR|LOGIN TYPE|API
 |-------|--------|----------|---|
@@ -78,6 +78,7 @@ Last update: 2021-05-16
 |Denmark|HBO Subscription Denmark|DIRECT|NORDIC/SPAIN|
 |Finland|HBO Subscription Finland|DIRECT|NORDIC/SPAIN|
 |Hungary|HBO Hungary|DIRECT (D2_C)|EU|
+|Hungary|Test HU 2|DIRECT (AFFILIATE)|EU|
 |Hungary|Micro-Wave kft.|DIRECT (AFFILIATE)|EU|
 |Hungary|Celldömölki Kábeltelevízió Kft.|DIRECT (AFFILIATE)|EU|
 |Hungary|PR-TELECOM|DIRECT (AFFILIATE)|EU|
