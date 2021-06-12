@@ -1,1 +1,1 @@
-This page will contain the integrity check checksum for all releases in the Kodi add-on repository. Form version 2.7.3 onward
+This page will contain the integrity check checksum for all releases form version 2.7.3 onward.
