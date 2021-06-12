@@ -1,1 +1,11 @@
-This is a step by step guide of how to generate a debug log for support.
+## How to make a Debug log?
+
+First enable Debug mode in the add-on Config->Expert->Debug->Debug (on)
+
+![](https://user-images.githubusercontent.com/46710439/121781823-dd22ff00-cba6-11eb-9420-53a013407feb.jpeg)
+
+Then follow the official steps in Kodi wiki https://kodi.wiki/view/Log_file/Easy
+
+After debug logging is no longer needed disable debug mode in the add-on Config->Expert->Debug->Debug (off) and disable Debug logging in Kodi.
+
+Having Debug mode enabled in the add-on settings might slow down add-on operations and is recommended to leave it on only while needed.
