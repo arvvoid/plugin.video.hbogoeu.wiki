@@ -23,7 +23,7 @@
 _Please note this list gets updated weekly using an automated script.<br>The list in the add-on during the setup gets pulled in real-time from the API and is accurate and always up to date._
 
 <!--- BEGIN GENERATED --->
-Last update: 2021-07-11
+Last update: 2021-07-18
 
 |COUNTRY|OPERATOR|LOGIN TYPE|API
 |-------|--------|----------|---|
@@ -113,6 +113,8 @@ Last update: 2021-07-11
 |Montenegro|HBO GO VIP/Club Montenegro|DIRECT (AFFILIATE)|EU|
 |Montenegro|TEST N 1|DIRECT (AFFILIATE)|EU|
 |Montenegro|TEST N 2|DIRECT (AFFILIATE)|EU|
+|Montenegro|TEST N 4|DIRECT (AFFILIATE)|EU|
+|Montenegro|TEST N 3|DIRECT (AFFILIATE)|EU|
 |Norway|HBO Subscription Norway|DIRECT|NORDIC/SPAIN|
 |Polonia|HBO Poland|DIRECT (D2_C)|EU|
 |Polonia|Orange|DIRECT (AFFILIATE)|EU|
