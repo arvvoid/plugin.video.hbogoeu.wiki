@@ -23,7 +23,7 @@
 _Please note this list gets updated weekly using an automated script.<br>The list in the add-on during the setup gets pulled in real-time from the API and is accurate and always up to date._
 
 <!--- BEGIN GENERATED --->
-Last update: 2021-07-25
+Last update: 2021-08-01
 
 |COUNTRY|OPERATOR|LOGIN TYPE|API
 |-------|--------|----------|---|
@@ -45,6 +45,7 @@ Last update: 2021-07-25
 |Bulgaria|NET1|DIRECT (AFFILIATE)|EU|
 |Bulgaria|M SAT CABLE EAD|DIRECT (AFFILIATE)|EU|
 |Bulgaria|HBO GO Vip/Club Bulgaria|DIRECT (AFFILIATE)|EU|
+|Bulgaria|Test BG 2|DIRECT (AFFILIATE)|EU|
 |Croatia|HBO Croatia|DIRECT (D2_C)|EU|
 |Croatia|bonbon|DIRECT (AFFILIATE)|EU|
 |Croatia|Hrvatski Telekom d.d.|DIRECT (AFFILIATE)|EU|
@@ -115,6 +116,9 @@ Last update: 2021-07-25
 |Montenegro|TEST N 2|DIRECT (AFFILIATE)|EU|
 |Montenegro|TEST N 4|DIRECT (AFFILIATE)|EU|
 |Montenegro|TEST N 3|DIRECT (AFFILIATE)|EU|
+|Montenegro|TEST N 5|DIRECT (AFFILIATE)|EU|
+|Montenegro|TEST N 6|DIRECT (AFFILIATE)|EU|
+|Montenegro|TEST N 7|DIRECT (AFFILIATE)|EU|
 |Norway|HBO Subscription Norway|DIRECT|NORDIC/SPAIN|
 |Polonia|HBO Poland|DIRECT (D2_C)|EU|
 |Polonia|Orange|DIRECT (AFFILIATE)|EU|
@@ -146,6 +150,7 @@ Last update: 2021-07-25
 |Polonia|UPC Polska|DIRECT (AFFILIATE)|EU|
 |Polonia|HBO GO Vip/Club Poland|DIRECT (AFFILIATE)|EU|
 |Polonia|TEST PL 3|DIRECT (AFFILIATE)|EU|
+|Polonia|Test PL 4|DIRECT (AFFILIATE)|EU|
 |Portugal|HBO Portugal|DIRECT (D2_C)|EU|
 |Portugal|Vodafone TV|DIRECT (AFFILIATE)|EU|
 |Portugal|Vodafone Móvel|DIRECT (AFFILIATE)|EU|
