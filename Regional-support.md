@@ -23,7 +23,7 @@
 _Please note this list gets updated weekly using an automated script.<br>The list in the add-on during the setup gets pulled in real-time from the API and is accurate and always up to date._
 
 <!--- BEGIN GENERATED --->
-Last update: 2021-08-15
+Last update: 2021-08-22
 
 |COUNTRY|OPERATOR|LOGIN TYPE|API
 |-------|--------|----------|---|
@@ -150,6 +150,7 @@ Last update: 2021-08-15
 |Polonia|UPC Polska|DIRECT (AFFILIATE)|EU|
 |Polonia|HBO GO Vip/Club Poland|DIRECT (AFFILIATE)|EU|
 |Polonia|TEST PL 3|DIRECT (AFFILIATE)|EU|
+|Polonia|TEST N 1|DIRECT (AFFILIATE)|EU|
 |Polonia|Test PL 4|DIRECT (AFFILIATE)|EU|
 |Portugal|HBO Portugal|DIRECT (D2_C)|EU|
 |Portugal|Vodafone TV|DIRECT (AFFILIATE)|EU|
