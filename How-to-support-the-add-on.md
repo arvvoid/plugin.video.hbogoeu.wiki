@@ -23,4 +23,8 @@ Please note that this is **gratefully accepted** and a **nice incentive** but **
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;or
 
+<a href="https://liberapay.com/arvvoid/donate" target='_blank'><img alt="Donate using Liberapay" src="https://liberapay.com/assets/widgets/donate.svg"></a>
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;or
+
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;![BitCoin Logo](https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Bitcoin_logo.svg/252px-Bitcoin_logo.svg.png) donate: bc1ql55ceprp0q000l7hxfwzd0up2reuh80ehz0rts
