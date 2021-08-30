@@ -18,7 +18,6 @@ You can help with the development and support the add-on in many different ways 
 
 9. If you are a happy user and want to buy me a coffee for maintenance, support and the free time spent on this add-on you can do so.<br />
 Please note that this is **gratefully accepted** and a **nice incentive** but **_completely optional and brings no special benefits_**.
-For donations > 20EUR if you leave your GitHub username I will add to the [All Contributors](https://github.com/arvvoid/plugin.video.hbogoeu#contributors-) list for financial support 💵.
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href='https://ko-fi.com/V7V36066D' target='_blank'><img height='36' style='border:0px;height:36px;' src='https://cdn.ko-fi.com/cdn/kofi2.png?v=3' border='0' alt='Buy Me a Coffee at ko-fi.com' /></a>
 
