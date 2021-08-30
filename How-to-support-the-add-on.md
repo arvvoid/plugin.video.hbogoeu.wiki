@@ -23,7 +23,7 @@ Please note that this is **gratefully accepted** and a **nice incentive** but **
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;or
 
-<a href="https://liberapay.com/arvvoid/donate" target='_blank'><img alt="Donate using Liberapay" src="https://liberapay.com/assets/widgets/donate.svg"></a>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://liberapay.com/arvvoid/donate" target='_blank'><img alt="Donate using Liberapay" src="https://liberapay.com/assets/widgets/donate.svg"></a>
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;or
 
