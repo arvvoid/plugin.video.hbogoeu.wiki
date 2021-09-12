@@ -23,7 +23,7 @@
 _Please note this list gets updated weekly using an automated script.<br>The list in the add-on during the setup gets pulled in real-time from the API and is accurate and always up to date._
 
 <!--- BEGIN GENERATED --->
-Last update: 2021-09-05
+Last update: 2021-09-12
 
 |COUNTRY|OPERATOR|LOGIN TYPE|API
 |-------|--------|----------|---|
@@ -121,6 +121,10 @@ Last update: 2021-09-05
 |Montenegro|TEST N 7|DIRECT (AFFILIATE)|EU|
 |Montenegro|TEST N 8|DIRECT (AFFILIATE)|EU|
 |Montenegro|TEST N 9|DIRECT (AFFILIATE)|EU|
+|Montenegro|TEST N 10|DIRECT (AFFILIATE)|EU|
+|Montenegro|TEST N 11|DIRECT (AFFILIATE)|EU|
+|Montenegro|TEST N 12|DIRECT (AFFILIATE)|EU|
+|Montenegro|TEST N 13|DIRECT (AFFILIATE)|EU|
 |Norway|HBO Subscription Norway|DIRECT|NORDIC/SPAIN|
 |Polonia|HBO Poland|DIRECT (D2_C)|EU|
 |Polonia|Orange|DIRECT (AFFILIATE)|EU|
