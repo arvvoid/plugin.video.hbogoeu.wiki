@@ -23,7 +23,7 @@
 _Please note this list gets updated weekly using an automated script.<br>The list in the add-on during the setup gets pulled in real-time from the API and is accurate and always up to date._
 
 <!--- BEGIN GENERATED --->
-Last update: 2021-09-12
+Last update: 2021-09-19
 
 |COUNTRY|OPERATOR|LOGIN TYPE|API
 |-------|--------|----------|---|
@@ -125,6 +125,7 @@ Last update: 2021-09-12
 |Montenegro|TEST N 11|DIRECT (AFFILIATE)|EU|
 |Montenegro|TEST N 12|DIRECT (AFFILIATE)|EU|
 |Montenegro|TEST N 13|DIRECT (AFFILIATE)|EU|
+|Montenegro|TEST N 14|DIRECT (AFFILIATE)|EU|
 |Norway|HBO Subscription Norway|DIRECT|NORDIC/SPAIN|
 |Polonia|HBO Poland|DIRECT (D2_C)|EU|
 |Polonia|Orange|DIRECT (AFFILIATE)|EU|
@@ -166,7 +167,6 @@ Last update: 2021-09-12
 |Romania|NextGen Communications|DIRECT (AFFILIATE)|EU|
 |Romania|INTERSAT|DIRECT (AFFILIATE)|EU|
 |Romania|DIGI / RCS & RDS|DIRECT (AFFILIATE)|EU|
-|Romania|Telekom Romania Business|DIRECT (AFFILIATE)|EU|
 |Romania|INES|DIRECT (AFFILIATE)|EU|
 |Romania|Vodafone|DIRECT (AFFILIATE)|EU|
 |Romania|Orange Romania|DIRECT (AFFILIATE)|EU|
