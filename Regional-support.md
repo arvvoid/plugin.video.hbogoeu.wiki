@@ -23,7 +23,7 @@
 _Please note this list gets updated weekly using an automated script.<br>The list in the add-on during the setup gets pulled in real-time from the API and is accurate and always up to date._
 
 <!--- BEGIN GENERATED --->
-Last update: 2021-09-26
+Last update: 2021-10-03
 
 |COUNTRY|OPERATOR|LOGIN TYPE|API
 |-------|--------|----------|---|
@@ -45,7 +45,6 @@ Last update: 2021-09-26
 |Bulgaria|NET1|DIRECT (AFFILIATE)|EU|
 |Bulgaria|M SAT CABLE EAD|DIRECT (AFFILIATE)|EU|
 |Bulgaria|HBO GO Vip/Club Bulgaria|DIRECT (AFFILIATE)|EU|
-|Bulgaria|Test BG 2|DIRECT (AFFILIATE)|EU|
 |Croatia|HBO Croatia|DIRECT (D2_C)|EU|
 |Croatia|bonbon|DIRECT (AFFILIATE)|EU|
 |Croatia|Hrvatski Telekom d.d.|DIRECT (AFFILIATE)|EU|
@@ -112,14 +111,6 @@ Last update: 2021-09-26
 |Montenegro|Crnogorski Telekom|DIRECT (AFFILIATE)|EU|
 |Montenegro|Telenor Montenegro|DIRECT (AFFILIATE)|EU|
 |Montenegro|HBO GO VIP/Club Montenegro|DIRECT (AFFILIATE)|EU|
-|Montenegro|TEST N 1|DIRECT (AFFILIATE)|EU|
-|Montenegro|TEST N 2|DIRECT (AFFILIATE)|EU|
-|Montenegro|TEST N 4|DIRECT (AFFILIATE)|EU|
-|Montenegro|TEST N 3|DIRECT (AFFILIATE)|EU|
-|Montenegro|TEST N 5|DIRECT (AFFILIATE)|EU|
-|Montenegro|TEST N 6|DIRECT (AFFILIATE)|EU|
-|Montenegro|TEST N 7|DIRECT (AFFILIATE)|EU|
-|Montenegro|TEST N 8|DIRECT (AFFILIATE)|EU|
 |Montenegro|TEST N 9|DIRECT (AFFILIATE)|EU|
 |Montenegro|TEST N 10|DIRECT (AFFILIATE)|EU|
 |Montenegro|TEST N 11|DIRECT (AFFILIATE)|EU|
@@ -128,6 +119,8 @@ Last update: 2021-09-26
 |Montenegro|TEST N 14|DIRECT (AFFILIATE)|EU|
 |Montenegro|TEST N 15|DIRECT (AFFILIATE)|EU|
 |Montenegro|TEST N 16|DIRECT (AFFILIATE)|EU|
+|Montenegro|UAT N 1|DIRECT (AFFILIATE)|EU|
+|Montenegro|TEST N 17|DIRECT (AFFILIATE)|EU|
 |Norway|HBO Subscription Norway|DIRECT|NORDIC/SPAIN|
 |Polonia|HBO Poland|DIRECT (D2_C)|EU|
 |Polonia|Orange|DIRECT (AFFILIATE)|EU|
@@ -158,7 +151,7 @@ Last update: 2021-09-26
 |Polonia|Eltronik|DIRECT (AFFILIATE)|EU|
 |Polonia|UPC Polska|DIRECT (AFFILIATE)|EU|
 |Polonia|HBO GO Vip/Club Poland|DIRECT (AFFILIATE)|EU|
-|Polonia|TEST PL 3|DIRECT (AFFILIATE)|EU|
+|Polonia|T-Mobile|DIRECT (AFFILIATE)|EU|
 |Portugal|HBO Portugal|DIRECT (D2_C)|EU|
 |Portugal|Vodafone TV|DIRECT (AFFILIATE)|EU|
 |Portugal|Vodafone Móvel|DIRECT (AFFILIATE)|EU|
