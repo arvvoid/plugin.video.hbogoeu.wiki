@@ -23,7 +23,7 @@
 _Please note this list gets updated weekly using an automated script.<br>The list in the add-on during the setup gets pulled in real-time from the API and is accurate and always up to date._
 
 <!--- BEGIN GENERATED --->
-Last update: 2021-10-10
+Last update: 2021-10-17
 
 |COUNTRY|OPERATOR|LOGIN TYPE|API
 |-------|--------|----------|---|
@@ -110,8 +110,6 @@ Last update: 2021-10-10
 |Montenegro|Crnogorski Telekom|DIRECT (AFFILIATE)|EU|
 |Montenegro|Telenor Montenegro|DIRECT (AFFILIATE)|EU|
 |Montenegro|HBO GO VIP/Club Montenegro|DIRECT (AFFILIATE)|EU|
-|Montenegro|TEST N 14|DIRECT (AFFILIATE)|EU|
-|Montenegro|TEST N 15|DIRECT (AFFILIATE)|EU|
 |Montenegro|UAT N 1|DIRECT (AFFILIATE)|EU|
 |Montenegro|UAT N 2|DIRECT (AFFILIATE)|EU|
 |Montenegro|UAT N 3|DIRECT (AFFILIATE)|EU|
