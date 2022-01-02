@@ -23,7 +23,7 @@
 _Please note this list gets updated weekly using an automated script.<br>The list in the add-on during the setup gets pulled in real-time from the API and is accurate and always up to date._
 
 <!--- BEGIN GENERATED --->
-Last update: 2021-12-26
+Last update: 2022-01-02
 
 |COUNTRY|OPERATOR|LOGIN TYPE|API
 |-------|--------|----------|---|
@@ -88,13 +88,11 @@ Last update: 2021-12-26
 |Hungary|HIR-SAT 2000 Kft.|DIRECT (AFFILIATE)|EU|
 |Hungary|Vidanet Zrt.|DIRECT (AFFILIATE)|EU|
 |Hungary|Telenor MyTV|DIRECT (AFFILIATE)|EU|
-|Hungary|Lát-Sat Kft.|DIRECT (AFFILIATE)|EU|
 |Hungary|DIGI Magyarország|DIRECT (AFFILIATE)|EU|
 |Hungary|Eurocable – Hello Digital|DIRECT (AFFILIATE)|EU|
 |Hungary|TARR Kft|DIRECT (AFFILIATE)|EU|
 |Hungary|Flip|DIRECT (AFFILIATE)|EU|
 |Hungary|INVITEL|DIRECT (AFFILIATE)|EU|
-|Hungary|Vác Városi Kábeltelevízió Kft.|DIRECT (AFFILIATE)|EU|
 |Hungary|Magyar Telekom Nyrt.|DIRECT (AFFILIATE)|EU|
 |Hungary|Direct One|DIRECT (AFFILIATE)|EU|
 |Hungary|Vodafone Magyarország Zrt.|DIRECT (AFFILIATE)|EU|
