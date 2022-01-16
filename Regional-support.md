@@ -23,7 +23,7 @@
 _Please note this list gets updated weekly using an automated script.<br>The list in the add-on during the setup gets pulled in real-time from the API and is accurate and always up to date._
 
 <!--- BEGIN GENERATED --->
-Last update: 2022-01-09
+Last update: 2022-01-16
 
 |COUNTRY|OPERATOR|LOGIN TYPE|API
 |-------|--------|----------|---|
@@ -111,13 +111,13 @@ Last update: 2022-01-09
 |Montenegro|UAT N 1|DIRECT (AFFILIATE)|EU|
 |Montenegro|UAT N 2|DIRECT (AFFILIATE)|EU|
 |Montenegro|UAT N 3|DIRECT (AFFILIATE)|EU|
-|Montenegro|TEST N 21|DIRECT (AFFILIATE)|EU|
+|Montenegro|TEST B 1|DIRECT (AFFILIATE)|EU|
+|Montenegro|TEST B 2|DIRECT (AFFILIATE)|EU|
 |Norway|HBO Subscription Norway|DIRECT|NORDIC/SPAIN|
 |Polonia|HBO Poland|DIRECT (D2_C)|EU|
 |Polonia|Orange|DIRECT (AFFILIATE)|EU|
 |Polonia|IPLA|DIRECT (AFFILIATE)|EU|
 |Polonia|Polsat Box wcześniej Cyfrowy Polsat|DIRECT (AFFILIATE)|EU|
-|Polonia|CANAL+ online / TV na kartę|DIRECT (AFFILIATE)|EU|
 |Polonia|Test PL 1|DIRECT (AFFILIATE)|EU|
 |Polonia|Test PL 2|DIRECT (AFFILIATE)|EU|
 |Polonia|PROMAX|DIRECT (AFFILIATE)|EU|
@@ -136,7 +136,7 @@ Last update: 2022-01-09
 |Polonia|TOYA|DIRECT (AFFILIATE)|EU|
 |Polonia|Netia|DIRECT (AFFILIATE)|EU|
 |Polonia|STANSAT|DIRECT (AFFILIATE)|EU|
-|Polonia|CANAL+ telewizja satelitarna|DIRECT (AFFILIATE)|EU|
+|Polonia|CANAL+|DIRECT (AFFILIATE)|EU|
 |Polonia|Player+|DIRECT (AFFILIATE)|EU|
 |Polonia|JAMBOX|DIRECT (AFFILIATE)|EU|
 |Polonia|Eltronik|DIRECT (AFFILIATE)|EU|
@@ -148,7 +148,6 @@ Last update: 2022-01-09
 |Portugal|Vodafone Móvel|DIRECT (AFFILIATE)|EU|
 |Romania|HBO Romania|DIRECT (D2_C)|EU|
 |Romania|Telekom Romania|DIRECT (AFFILIATE)|EU|
-|Romania|Vodafone – servicii fixe si TV|DIRECT (AFFILIATE)|EU|
 |Romania|Focus Sat|DIRECT (AFFILIATE)|EU|
 |Romania|NextGen Communications|DIRECT (AFFILIATE)|EU|
 |Romania|INTERSAT|DIRECT (AFFILIATE)|EU|
