@@ -23,7 +23,7 @@
 _Please note this list gets updated weekly using an automated script.<br>The list in the add-on during the setup gets pulled in real-time from the API and is accurate and always up to date._
 
 <!--- BEGIN GENERATED --->
-Last update: 2022-01-23
+Last update: 2022-01-30
 
 |COUNTRY|OPERATOR|LOGIN TYPE|API
 |-------|--------|----------|---|
@@ -98,6 +98,7 @@ Last update: 2022-01-23
 |Hungary|Vodafone Magyarország Zrt.|DIRECT (AFFILIATE)|EU|
 |Hungary|HBO GO Vip/Club Hungary|DIRECT (AFFILIATE)|EU|
 |Hungary|Test HU 3|DIRECT (AFFILIATE)|EU|
+|Hungary|WarnerMedia|DIRECT (AFFILIATE)|EU|
 |Macedonia|HBO Macedonia|DIRECT (D2_C)|EU|
 |Macedonia|А1 Македонија|DIRECT (AFFILIATE)|EU|
 |Macedonia|Македонски Телеком|DIRECT (AFFILIATE)|EU|
@@ -113,7 +114,6 @@ Last update: 2022-01-23
 |Montenegro|UAT N 3|DIRECT (AFFILIATE)|EU|
 |Montenegro|TEST B 1|DIRECT (AFFILIATE)|EU|
 |Montenegro|TEST B 2|DIRECT (AFFILIATE)|EU|
-|Montenegro|TEST N 23|DIRECT (AFFILIATE)|EU|
 |Norway|HBO Subscription Norway|DIRECT|NORDIC/SPAIN|
 |Polonia|HBO Poland|DIRECT (D2_C)|EU|
 |Polonia|Orange|DIRECT (AFFILIATE)|EU|
