@@ -23,7 +23,7 @@
 _Please note this list gets updated weekly using an automated script.<br>The list in the add-on during the setup gets pulled in real-time from the API and is accurate and always up to date._
 
 <!--- BEGIN GENERATED --->
-Last update: 2022-01-30
+Last update: 2022-02-06
 
 |COUNTRY|OPERATOR|LOGIN TYPE|API
 |-------|--------|----------|---|
@@ -151,12 +151,10 @@ Last update: 2022-01-30
 |Romania|Telekom Romania|DIRECT (AFFILIATE)|EU|
 |Romania|Focus Sat|DIRECT (AFFILIATE)|EU|
 |Romania|NextGen Communications|DIRECT (AFFILIATE)|EU|
-|Romania|INTERSAT|DIRECT (AFFILIATE)|EU|
 |Romania|DIGI / RCS & RDS|DIRECT (AFFILIATE)|EU|
 |Romania|INES|DIRECT (AFFILIATE)|EU|
 |Romania|Vodafone|DIRECT (AFFILIATE)|EU|
 |Romania|Orange Romania|DIRECT (AFFILIATE)|EU|
-|Romania|TV SAT 2002|DIRECT (AFFILIATE)|EU|
 |Romania|HBO GO Vip/Club Romania|DIRECT (AFFILIATE)|EU|
 |Serbia|HBO Serbia|DIRECT (D2_C)|EU|
 |Serbia|Orion Telekom|DIRECT (AFFILIATE)|EU|
