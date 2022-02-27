@@ -23,7 +23,7 @@
 _Please note this list gets updated weekly using an automated script.<br>The list in the add-on during the setup gets pulled in real-time from the API and is accurate and always up to date._
 
 <!--- BEGIN GENERATED --->
-Last update: 2022-02-20
+Last update: 2022-02-27
 
 |COUNTRY|OPERATOR|LOGIN TYPE|API
 |-------|--------|----------|---|
@@ -184,7 +184,6 @@ Last update: 2022-02-20
 |Slovakia|TEST SK 2|DIRECT (AFFILIATE)|EU|
 |Slovenija|HBO Slovenia|DIRECT (D2_C)|EU|
 |Slovenija|Telemach Slovenia|DIRECT (AFFILIATE)|EU|
-|Slovenija|Ario d.o.o.|DIRECT (AFFILIATE)|EU|
 |Slovenija|A1 Slovenija|DIRECT (AFFILIATE)|EU|
 |Slovenija|T-2 d.o.o.|DIRECT (AFFILIATE)|EU|
 |Slovenija|Telekom Slovenije|DIRECT (AFFILIATE)|EU|
