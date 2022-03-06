@@ -23,7 +23,7 @@
 _Please note this list gets updated weekly using an automated script.<br>The list in the add-on during the setup gets pulled in real-time from the API and is accurate and always up to date._
 
 <!--- BEGIN GENERATED --->
-Last update: 2022-02-27
+Last update: 2022-03-06
 
 |COUNTRY|OPERATOR|LOGIN TYPE|API
 |-------|--------|----------|---|
@@ -35,7 +35,7 @@ Last update: 2022-02-27
 |Bosnia and Herzegovina|HBO GO VIP/Club Bosnia|DIRECT (AFFILIATE)|EU|
 |Bulgaria|HBO Bulgaria|DIRECT (D2_C)|EU|
 |Bulgaria|Test BG 1|DIRECT (AFFILIATE)|EU|
-|Bulgaria|Telenor|DIRECT (AFFILIATE)|EU|
+|Bulgaria|Yettel|DIRECT (AFFILIATE)|EU|
 |Bulgaria|A1 Bulgaria|DIRECT (AFFILIATE)|EU|
 |Bulgaria|Silistra TV - Силистра ТВ|DIRECT (AFFILIATE)|EU|
 |Bulgaria|NetWorx|DIRECT (AFFILIATE)|EU|
@@ -45,6 +45,7 @@ Last update: 2022-02-27
 |Bulgaria|NET1|DIRECT (AFFILIATE)|EU|
 |Bulgaria|M SAT CABLE EAD|DIRECT (AFFILIATE)|EU|
 |Bulgaria|HBO GO Vip/Club Bulgaria|DIRECT (AFFILIATE)|EU|
+|Bulgaria|TEST-BG9|DIRECT (AFFILIATE)|EU|
 |Croatia|HBO Croatia|DIRECT (D2_C)|EU|
 |Croatia|bonbon|DIRECT (AFFILIATE)|EU|
 |Croatia|Hrvatski Telekom d.d.|DIRECT (AFFILIATE)|EU|
@@ -87,7 +88,7 @@ Last update: 2022-02-27
 |Hungary|Klapka Lakásszövetkezet|DIRECT (AFFILIATE)|EU|
 |Hungary|HIR-SAT 2000 Kft.|DIRECT (AFFILIATE)|EU|
 |Hungary|Vidanet Zrt.|DIRECT (AFFILIATE)|EU|
-|Hungary|Telenor MyTV|DIRECT (AFFILIATE)|EU|
+|Hungary|Yettel|DIRECT (AFFILIATE)|EU|
 |Hungary|DIGI Magyarország|DIRECT (AFFILIATE)|EU|
 |Hungary|Eurocable – Hello Digital|DIRECT (AFFILIATE)|EU|
 |Hungary|TARR Kft|DIRECT (AFFILIATE)|EU|
@@ -99,6 +100,8 @@ Last update: 2022-02-27
 |Hungary|HBO GO Vip/Club Hungary|DIRECT (AFFILIATE)|EU|
 |Hungary|Test HU 3|DIRECT (AFFILIATE)|EU|
 |Hungary|WarnerMedia|DIRECT (AFFILIATE)|EU|
+|Hungary|TEST_HU4|DIRECT (AFFILIATE)|EU|
+|Hungary|WarnerMedia 2|DIRECT (AFFILIATE)|EU|
 |Macedonia|HBO Macedonia|DIRECT (D2_C)|EU|
 |Macedonia|А1 Македонија|DIRECT (AFFILIATE)|EU|
 |Macedonia|Македонски Телеком|DIRECT (AFFILIATE)|EU|
@@ -114,6 +117,8 @@ Last update: 2022-02-27
 |Montenegro|UAT N 3|DIRECT (AFFILIATE)|EU|
 |Montenegro|TEST B 1|DIRECT (AFFILIATE)|EU|
 |Montenegro|TEST B 2|DIRECT (AFFILIATE)|EU|
+|Montenegro|TEST B 3|DIRECT (AFFILIATE)|EU|
+|Montenegro|TEST B 4|DIRECT (AFFILIATE)|EU|
 |Norway|HBO Subscription Norway|DIRECT|NORDIC/SPAIN|
 |Polonia|HBO Poland|DIRECT (D2_C)|EU|
 |Polonia|Orange|DIRECT (AFFILIATE)|EU|
@@ -147,6 +152,7 @@ Last update: 2022-02-27
 |Portugal|HBO Portugal|DIRECT (D2_C)|EU|
 |Portugal|Vodafone TV|DIRECT (AFFILIATE)|EU|
 |Portugal|Vodafone Móvel|DIRECT (AFFILIATE)|EU|
+|Portugal|Vodafone|DIRECT (AFFILIATE)|EU|
 |Romania|HBO Romania|DIRECT (D2_C)|EU|
 |Romania|Telekom Romania|DIRECT (AFFILIATE)|EU|
 |Romania|Focus Sat|DIRECT (AFFILIATE)|EU|
@@ -162,7 +168,7 @@ Last update: 2022-02-27
 |Serbia|SBB|DIRECT (AFFILIATE)|EU|
 |Serbia|SAT-TRAKT|DIRECT (AFFILIATE)|EU|
 |Serbia|Telekom Srbija|DIRECT (AFFILIATE)|EU|
-|Serbia|Telenor Serbia|DIRECT (AFFILIATE)|EU|
+|Serbia|Yettel|DIRECT (AFFILIATE)|EU|
 |Serbia|HBO GO Vip/Club Serbia|DIRECT (AFFILIATE)|EU|
 |Slovakia|HBO Slovakia|DIRECT (D2_C)|EU|
 |Slovakia|Skylink SK|DIRECT (AFFILIATE)|EU|
