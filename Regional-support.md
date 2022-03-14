@@ -1,3 +1,5 @@
+The Hbo Go service has been replaced by Hbo Max https://www.hbomax.com/
+
 ✔ - feature availible for the region and working in the add-on <br>
 ✖ - feature availible for the region but not implemented or broken in the add-on <br>
 ⛔ feature not availible for the region <br>
